@@ -29,7 +29,7 @@ STATIC_DIR = Path(__file__).resolve().parent / "static"
 app = FastAPI(
     title="GuestPulse API",
     description="O'zbek tilidagi do'kon va restoran sharhlarini sentiment tahlil qilish va biznes dashboard API",
-    version="1.0.0",
+    version="1.1.0",
 )
 
 app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
@@ -37,10 +37,6 @@ app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 
 class PredictRequest(BaseModel):
     text: str = Field(..., min_length=2, max_length=2000, description="O'zbek tilidagi sharh matni")
-
-
-class BatchPredictRequest(BaseModel):
-    reviews: list[str] = Field(..., min_length=1, max_length=500)
 
 
 def _load_model() -> Any:
@@ -65,14 +61,17 @@ def _load_reviews() -> pd.DataFrame:
 
 
 MODEL = _load_model()
-METRICS = _load_metrics()
 
 
 def predict_single(text: str) -> dict[str, Any]:
     """Predict sentiment probabilities and extract business aspects for one Uzbek review."""
-    cleaned = text.strip()
-    if not cleaned:
-        raise HTTPException(status_code=400, detail="Sharh matni bo'sh bo'lmasligi kerak.")
+    cleaned = (text or "").strip()
+    normalized = normalize_uzbek_text(cleaned)
+    if not cleaned or not normalized:
+        raise HTTPException(
+            status_code=400,
+            detail="Sharh matnida tahlil qilish uchun kamida bitta ma'noli so'z bo'lishi kerak.",
+        )
 
     probs_arr = MODEL.predict_proba([cleaned])[0]
     classes = list(MODEL.classes_)
@@ -82,7 +81,7 @@ def predict_single(text: str) -> dict[str, Any]:
 
     return {
         "text": cleaned,
-        "normalized_text": normalize_uzbek_text(cleaned),
+        "normalized_text": normalized,
         "sentiment": predicted,
         "confidence": round(confidence, 4),
         "probabilities": {
@@ -92,6 +91,17 @@ def predict_single(text: str) -> dict[str, Any]:
         },
         "aspects": extract_business_aspects(cleaned),
     }
+
+
+def _read_uploaded_csv(content: bytes) -> pd.DataFrame:
+    """Read uploaded CSV bytes with encoding and delimiter fallbacks."""
+    last_err: Exception | None = None
+    for enc in ("utf-8-sig", "utf-8", "cp1251", "latin1"):
+        try:
+            return pd.read_csv(io.BytesIO(content), encoding=enc, sep=None, engine="python")
+        except Exception as exc:
+            last_err = exc
+    raise HTTPException(status_code=400, detail=f"CSV faylni o'qishda xatolik: {last_err}")
 
 
 @app.get("/", include_in_schema=False)
@@ -111,6 +121,7 @@ def get_dashboard_data(
     search: str = Query(default="", description="Search text in reviews or business name"),
 ) -> dict[str, Any]:
     df = _load_reviews()
+    metrics = _load_metrics()
 
     if category != "all":
         filtered_df = df[df["category"] == category].copy()
@@ -122,10 +133,8 @@ def get_dashboard_data(
     pos_count = int(sent_counts.get("positive", 0))
     neu_count = int(sent_counts.get("neutral", 0))
     neg_count = int(sent_counts.get("negative", 0))
-
     avg_rating = round(float(filtered_df["rating"].mean()), 2) if total > 0 else 0.0
 
-    # Monthly trend
     monthly_grouped = (
         filtered_df.groupby(["month", "sentiment"]).size().unstack(fill_value=0).sort_index()
     )
@@ -139,7 +148,6 @@ def get_dashboard_data(
         for month, row in monthly_grouped.iterrows()
     ]
 
-    # Category breakdown (always computed on full df for comparison)
     cat_breakdown = []
     for cat_name, grp in df.groupby("category"):
         c_counts = grp["sentiment"].value_counts().to_dict()
@@ -154,7 +162,6 @@ def get_dashboard_data(
             }
         )
 
-    # Business leaderboard
     biz_rows = []
     for (biz_name, biz_cat), grp in filtered_df.groupby(["business_name", "category"]):
         b_total = int(len(grp))
@@ -172,7 +179,6 @@ def get_dashboard_data(
         )
     biz_rows.sort(key=lambda x: (x["positive_pct"], x["avg_rating"]), reverse=True)
 
-    # Aspect insights
     aspect_stats: dict[str, dict[str, int]] = {}
     for _, row in filtered_df.iterrows():
         s = str(row["sentiment"])
@@ -193,7 +199,6 @@ def get_dashboard_data(
     ]
     aspect_insights.sort(key=lambda x: x["total"], reverse=True)
 
-    # Reviews explorer list
     rev_df = filtered_df
     if sentiment != "all":
         rev_df = rev_df[rev_df["sentiment"] == sentiment]
@@ -205,7 +210,8 @@ def get_dashboard_data(
         )
         rev_df = rev_df[mask]
 
-    rev_df = rev_df.sort_values("date", ascending=False).head(60)
+    reviews_total_filtered = int(len(rev_df))
+    rev_df = rev_df.sort_values("date", ascending=False).head(80)
     reviews_list = [
         {
             "id": int(r["id"]),
@@ -228,9 +234,9 @@ def get_dashboard_data(
             "neutral_pct": round((neu_count / total) * 100, 1) if total else 0.0,
             "negative_pct": round((neg_count / total) * 100, 1) if total else 0.0,
             "avg_rating": avg_rating,
-            "best_model": METRICS.get("best_model", "Logistic Regression"),
-            "model_accuracy": METRICS.get("accuracy", 0.0),
-            "model_macro_f1": METRICS.get("macro_f1", 0.0),
+            "best_model": metrics.get("best_model", "Logistic Regression"),
+            "model_accuracy": metrics.get("accuracy", 0.0),
+            "model_macro_f1": metrics.get("macro_f1", 0.0),
         },
         "sentiment_distribution": {
             "positive": pos_count,
@@ -241,7 +247,8 @@ def get_dashboard_data(
         "category_breakdown": cat_breakdown,
         "business_leaderboard": biz_rows,
         "aspect_insights": aspect_insights,
-        "model_metrics": METRICS,
+        "model_metrics": metrics,
+        "reviews_total_filtered": reviews_total_filtered,
         "reviews": reviews_list,
     }
 
@@ -257,10 +264,9 @@ async def analyze_batch(file: UploadFile = File(...)) -> dict[str, Any]:
         raise HTTPException(status_code=400, detail="Faqat .csv formatidagi fayl yuklang.")
 
     content = await file.read()
-    try:
-        df = pd.read_csv(io.BytesIO(content))
-    except Exception as exc:
-        raise HTTPException(status_code=400, detail=f"CSV faylni o'qishda xatolik: {exc}") from exc
+    df = _read_uploaded_csv(content)
+    if df.empty:
+        raise HTTPException(status_code=400, detail="Yuklangan CSV fayl bo'sh.")
 
     text_col = None
     for candidate in ("review_text", "sharh", "text", "comment", "review"):
@@ -270,9 +276,9 @@ async def analyze_batch(file: UploadFile = File(...)) -> dict[str, Any]:
     if text_col is None:
         text_col = df.columns[0]
 
-    texts = df[text_col].dropna().astype(str).head(300).tolist()
+    texts = [t for t in df[text_col].dropna().astype(str).head(300).tolist() if normalize_uzbek_text(t)]
     if not texts:
-        raise HTTPException(status_code=400, detail="CSV faylda tahlil qilish uchun matn topilmadi.")
+        raise HTTPException(status_code=400, detail="CSV faylda tahlil qilish uchun ma'noli matn topilmadi.")
 
     results = [predict_single(t) for t in texts]
     summary = {
