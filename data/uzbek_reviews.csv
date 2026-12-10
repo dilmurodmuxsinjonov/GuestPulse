@@ -1,0 +1,601 @@
+﻿id,date,business_name,category,subcategory,rating,review_text,sentiment
+1,2026-06-13,Baraka Market,Do'kon,Supermarket,5,"Mahsulotlar har doim yangi va sarxil, kassada navbat yo‘q.",positive
+2,2026-06-13,Chorsu Choyxonasi,Restoran,Milliy taomlar,4,"Osh va shashliklari og'izda eriydi. yetkazib berish juda tez ishladi, interyeri shinam va yorug'.",positive
+3,2026-06-14,Evos,Restoran,Fast Food,2,"Ovqatlari umuman mazali emas, yetkazib berish bir yarim soatga kechikdi. boshqa bu yerga kelmaymiz.",negative
+4,2026-06-14,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,"Mahsulotlar sifati o‘rtacha. lekin yetkazib berish vaqti aniq emas. yomon ham emas, zo‘r ham emas.",neutral
+5,2026-06-15,Korzinka,Do'kon,Supermarket,3,"Do'kon assortimenti yomon emas. biroq ba'zi narsalar sal qimmatroq, o'rtacha xizmat.",neutral
+6,2026-06-15,Terra Pro,Do'kon,Kiyim-kechak,3,"Narxlar bozor bilan deyarli bir xil, biroq ba‘zi narsalar sal qimmatroq.",neutral
+7,2026-06-15,Baraka Market,Do'kon,Supermarket,1,Mahsulot sifati umuman yaxshi emas. kassada 25 daqiqa navbatda turdik. narxlari haddan tashqari qimmat.,negative
+8,2026-06-15,Texnomart,Do'kon,Elektronika,1,"Sotib olgan texnikam 2 kunda buzilib qoldi — peshtaxtadagi narx bilan kassadagi narx mos kelmadi, mijozlarga hurmat yo‘q ekan.",negative
+9,2026-06-16,Makro,Do'kon,Supermarket,4,"Non va pishiriqlar bo'limi juda zo'r. do'kon ichi keng va tartibli, hammaga tavsiya qilaman.",positive
+10,2026-06-17,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,"Kiyimlar ko'rinishi yaxshi. ammo mening o'lchamim tugab qolgan ekan, yomon ham emas, zo'r ham emas.",neutral
+11,2026-06-17,Texnomart,Do'kon,Elektronika,3,"Narxlar bozor bilan deyarli bir xil, ammo mening o‘lchamim tugab qolgan ekan.",neutral
+12,2026-06-18,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Kofesi oddiyroq. lekin narxlari biroz balandroq. shunchaki oddiy joy.,neutral
+13,2026-06-18,Safia Qandolatchilik,Restoran,Kafe & Qandolat,1,"Taom sovuq va sho’r bo’lib keldi, stollar kir va idishlar yaxshi yuvilmagan. asabimiz buzildi.",negative
+14,2026-06-18,Texnomart,Do'kon,Elektronika,1,Mahsulot sifati umuman yaxshi emas. kassada 25 daqiqa navbatda turdik. boshqa bu do‘konga kirmayman.,negative
+15,2026-06-19,Mediapark,Do'kon,Elektronika,4,Do’kon assortimenti yomon emas. biroq ba’zi narsalar sal qimmatroq. uyga yaqin bo’lgani uchun kirib turaman.,neutral
+16,2026-06-19,Makro,Do'kon,Supermarket,3,Narxlar bozor bilan deyarli bir xil. biroq ba'zi narsalar sal qimmatroq.,neutral
+17,2026-06-19,Makro,Do'kon,Supermarket,5,Kiyimlarning matosi sifatli va tikilishi chiroyli — kassada navbat yo'q. xariddan juda mamnunman.,positive
+18,2026-06-19,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Kofesi oddiyroq, lekin xodimlar soni kamroq ko‘rindi, o‘rtacha baho qo‘ysa bo‘ladi.",neutral
+19,2026-06-20,Evos,Restoran,Fast Food,4,"Ovqatlari yomon emas. faqat musiqa biroz baland qo‘yilgan, kundalik tushlik uchun normal.",neutral
+20,2026-06-20,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Lavashi yaxshi chiqqan. ammo avtoturargoh kichkina ekan.,neutral
+21,2026-06-21,Evos,Restoran,Fast Food,1,"Taom sovuq va sho’r bo’lib keldi. stollar kir va idishlar yaxshi yuvilmagan, asabimiz buzildi.",negative
+22,2026-06-22,Baraka Market,Do'kon,Supermarket,5,Non va pishiriqlar bo'limi juda zo'r. onlayn buyurtma o'sha kuni yetib keldi. hammaga tavsiya qilaman.,positive
+23,2026-06-22,Mediapark,Do'kon,Elektronika,1,"Sotib olgan texnikam 2 kunda buzilib qoldi, do’kon ichi tartibsiz va yoqimsiz hid bor.",negative
+24,2026-06-22,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,Ovqatlari juda mazali. ofitsiantlar juda xushmuomala va chaqqon.,positive
+25,2026-06-23,Oqtepa Lavash,Restoran,Fast Food,3,"Ovqatlari yomon emas — faqat musiqa biroz baland qo’yilgan, alohida ajralib turadigan jihati yo’q.",neutral
+26,2026-06-24,Tandir House,Restoran,Milliy taomlar,3,"Porsiyasi me’yorida — faqat musiqa biroz baland qo’yilgan, kundalik tushlik uchun normal.",neutral
+27,2026-06-24,Korzinka,Do'kon,Supermarket,5,"Non va pishiriqlar bo’limi juda zo’r, bo’lib to’lash shartlari qulay.",positive
+28,2026-06-24,Tandir House,Restoran,Milliy taomlar,3,"Ovqatlari yomon emas — lekin xodimlar soni kamroq ko‘rindi, shunchaki oddiy joy.",neutral
+29,2026-06-25,Mediapark,Do'kon,Elektronika,3,"Kiyimlar ko‘rinishi yaxshi. ammo mening o‘lchamim tugab qolgan ekan, yomon ham emas, zo‘r ham emas.",neutral
+30,2026-06-25,Texnomart,Do'kon,Elektronika,5,"Meva-sabzavotlar sifati a‘lo, onlayn buyurtma o‘sha kuni yetib keldi. rahmat, barakalla!.",positive
+31,2026-06-25,Beshqozon Osh Markazi,Restoran,Milliy taomlar,2,"Go'shti yaxshi pishmagan ekan. xizmat ko'rsatish juda sekin va yomon, juda hafsalamiz pir bo'ldi.",negative
+32,2026-06-26,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,"Taomlari issiq va xushbo‘y, xizmat ko‘rsatish darajasi yuqori, oilaviy tushlik qilish uchun ajoyib joy.",positive
+33,2026-06-26,Chorsu Choyxonasi,Restoran,Milliy taomlar,4,Porsiyasi me’yorida. lekin xodimlar soni kamroq ko’rindi. umuman olganda bo’ladi.,neutral
+34,2026-06-26,Evos,Restoran,Fast Food,2,"Go’shti yaxshi pishmagan ekan. hisobda ortiqcha summa qo’shib yozishibdi, tavsiya qilmayman.",negative
+35,2026-06-27,Terra Pro,Do'kon,Kiyim-kechak,3,"Mahsulotlar sifati o’rtacha — faqat sotuvchilar biroz band ko’rindi. yomon ham emas, zo’r ham emas.",neutral
+36,2026-06-27,Tandir House,Restoran,Milliy taomlar,1,Oshning guruchi ezilib ketgan — yetkazib berish bir yarim soatga kechikdi. boshqa bu yerga kelmaymiz.,negative
+37,2026-06-27,Bon! Kafe,Restoran,Kafe & Qandolat,5,"Ovqatlari juda mazali, xodimlar tabassum bilan kutib olishadi.",positive
+38,2026-06-28,Bon! Kafe,Restoran,Kafe & Qandolat,3,Menyuda tanlov yetarli. lekin narxlari biroz balandroq.,neutral
+39,2026-06-28,Texnomart,Do'kon,Elektronika,4,"Assortimenti juda keng — onlayn buyurtma o'sha kuni yetib keldi, hammaga tavsiya qilaman.",positive
+40,2026-06-28,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,"Kaboblari yumshoq va sersuv, ofitsiantlar juda xushmuomala va chaqqon. do'stlar bilan borishga zo'r joy.",positive
+41,2026-06-28,Mediapark,Do'kon,Elektronika,2,Sotib olgan texnikam 2 kunda buzilib qoldi. sotuvchi mijoz bilan qo'pol gaplashdi. mijozlarga hurmat yo'q ekan.,negative
+42,2026-06-29,Tandir House,Restoran,Milliy taomlar,3,"Ovqatlari yomon emas, biroq dam olish kunlari joy topish qiyin, umuman olganda bo‘ladi.",neutral
+43,2026-06-29,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,Ovqatlari yomon emas — ammo buyurtma sal kechikib keldi. kundalik tushlik uchun normal.,neutral
+44,2026-06-29,Evos,Restoran,Fast Food,5,"Kofe va shirinliklari a'lo darajada. stollar har doim toza va ozoda, hammaga tavsiya qilaman.",positive
+45,2026-06-30,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Kofe va shirinliklari a‘lo darajada — yetkazib berish juda tez ishladi, hammaga tavsiya qilaman.",positive
+46,2026-06-30,Korzinka,Do'kon,Supermarket,1,"Muddati o‘tgan mahsulotni sotishayotgan ekan. peshtaxtadagi narx bilan kassadagi narx mos kelmadi, tavsiya qilmayman.",negative
+47,2026-06-30,Havas,Do'kon,Supermarket,1,Meva-sabzavotlar ezilgan va sifatsiz. do‘kon ichi tartibsiz va yoqimsiz hid bor. mijozlarga hurmat yo‘q ekan.,negative
+48,2026-06-30,Havas,Do'kon,Supermarket,5,"Meva-sabzavotlar sifati a’lo, do’kon ichi keng va tartibli.",positive
+49,2026-07-01,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Kofesi oddiyroq. ammo avtoturargoh kichkina ekan, kundalik tushlik uchun normal.",neutral
+50,2026-07-01,Bon! Kafe,Restoran,Kafe & Qandolat,5,Osh va shashliklari og‘izda eriydi — buyurtmamiz 10 daqiqada tayyor bo‘ldi. do‘stlar bilan borishga zo‘r joy.,positive
+51,2026-07-01,Oqtepa Lavash,Restoran,Fast Food,3,Lavashi yaxshi chiqqan. biroq dam olish kunlari joy topish qiyin. umuman olganda bo’ladi.,neutral
+52,2026-07-02,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,"Taom sifati juda yomon — stollar kir va idishlar yaxshi yuvilmagan, asabimiz buzildi.",negative
+53,2026-07-02,Oqtepa Lavash,Restoran,Fast Food,3,"Ovqatlari yomon emas, faqat musiqa biroz baland qo‘yilgan, o‘rtacha baho qo‘ysa bo‘ladi.",neutral
+54,2026-07-02,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,2,Taom sovuq va sho‘r bo‘lib keldi. xizmat ko‘rsatish juda sekin va yomon.,negative
+55,2026-07-02,Oqtepa Lavash,Restoran,Fast Food,3,"Kofesi oddiyroq, biroq dam olish kunlari joy topish qiyin.",neutral
+56,2026-07-03,Baraka Market,Do'kon,Supermarket,1,"Muddati o’tgan mahsulotni sotishayotgan ekan, peshtaxtadagi narx bilan kassadagi narx mos kelmadi, narxlari haddan tashqari qimmat.",negative
+57,2026-07-04,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,"Ovqatlari juda mazali, xodimlar tabassum bilan kutib olishadi, narxlari hamyonbop.",positive
+58,2026-07-04,Chorsu Choyxonasi,Restoran,Milliy taomlar,2,Kofesi suvdek bemaza. yetkazib berish bir yarim soatga kechikdi. asabimiz buzildi.,negative
+59,2026-07-05,Baraka Market,Do'kon,Supermarket,3,"Narxlar bozor bilan deyarli bir xil, faqat sotuvchilar biroz band ko‘rindi. kundalik xaridlar uchun bo‘ladi.",neutral
+60,2026-07-05,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,2,Taom sovuq va sho'r bo'lib keldi — yetkazib berish bir yarim soatga kechikdi. asabimiz buzildi.,negative
+61,2026-07-05,Texnomart,Do'kon,Elektronika,1,Mahsulot sifati umuman yaxshi emas. qaytarib berish xizmati juda yomon. tavsiya qilmayman.,negative
+62,2026-07-05,Tandir House,Restoran,Milliy taomlar,4,"Taomlar ta’mi o’rtacha. lekin narxlari biroz balandroq, umuman olganda bo’ladi.",neutral
+63,2026-07-05,Makro,Do'kon,Supermarket,5,Assortimenti juda keng — do‘kon ichi keng va tartibli. hammaga tavsiya qilaman.,positive
+64,2026-07-06,Makro,Do'kon,Supermarket,3,"Mahsulotlar sifati o’rtacha, faqat sotuvchilar biroz band ko’rindi.",neutral
+65,2026-07-06,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,4,Kofe va shirinliklari a‘lo darajada. buyurtmamiz 10 daqiqada tayyor bo‘ldi. do‘stlar bilan borishga zo‘r joy.,positive
+66,2026-07-06,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,"Manti va somsalari uy taomidek mazali, ofitsiantlar juda xushmuomala va chaqqon, hammaga tavsiya qilaman.",positive
+67,2026-07-06,Mediapark,Do'kon,Elektronika,4,Meva-sabzavotlar sifati a'lo. bo'lib to'lash shartlari qulay.,positive
+68,2026-07-07,Bon! Kafe,Restoran,Kafe & Qandolat,3,Kofesi oddiyroq — biroq dam olish kunlari joy topish qiyin. umuman olganda bo'ladi.,neutral
+69,2026-07-07,Havas,Do'kon,Supermarket,1,"Kiyim bir yuvishda rangi chiqib ketdi, sotuvchi mijoz bilan qo’pol gaplashdi. mijozlarga hurmat yo’q ekan.",negative
+70,2026-07-07,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,"Lavashi yaxshi chiqqan, faqat musiqa biroz baland qo‘yilgan. umuman olganda bo‘ladi.",neutral
+71,2026-07-08,Korzinka,Do'kon,Supermarket,3,"Do‘kon assortimenti yomon emas. biroq ba‘zi narsalar sal qimmatroq. yomon ham emas, zo‘r ham emas.",neutral
+72,2026-07-08,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,Osh va shashliklari og’izda eriydi. xizmat ko’rsatish darajasi yuqori.,positive
+73,2026-07-08,Havas,Do'kon,Supermarket,1,Meva-sabzavotlar ezilgan va sifatsiz. kassada 25 daqiqa navbatda turdik.,negative
+74,2026-07-09,Baraka Market,Do'kon,Supermarket,5,"Kiyimlarning matosi sifatli va tikilishi chiroyli. sotuvchilar juda muloyim va yordamga tayyor, rahmat, barakalla!.",positive
+75,2026-07-09,Mediapark,Do'kon,Elektronika,5,"Meva-sabzavotlar sifati a‘lo. do‘kon ichi keng va tartibli, doim shu do‘kondan xarid qilaman.",positive
+76,2026-07-09,Evos,Restoran,Fast Food,5,"Taomlari issiq va xushbo'y. xodimlar tabassum bilan kutib olishadi, albatta yana kelamiz.",positive
+77,2026-07-09,Baraka Market,Do'kon,Supermarket,3,"Oddiy supermarket, ammo mening o‘lchamim tugab qolgan ekan.",neutral
+78,2026-07-10,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,"Manti va somsalari uy taomidek mazali — buyurtmamiz 10 daqiqada tayyor bo'ldi, hammaga tavsiya qilaman.",positive
+79,2026-07-10,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,Ovqatlari umuman mazali emas — ofitsiantni 25 daqiqa kutdik. asabimiz buzildi.,negative
+80,2026-07-10,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,4,"Kofe va shirinliklari a’lo darajada, stollar har doim toza va ozoda, albatta yana kelamiz.",positive
+81,2026-07-10,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,Taom sovuq va sho‘r bo‘lib keldi — hisobda ortiqcha summa qo‘shib yozishibdi. asabimiz buzildi.,negative
+82,2026-07-10,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,4,Do'kon assortimenti yomon emas. lekin kechqurun kassada biroz navbat bo'ladi.,neutral
+83,2026-07-10,Terra Pro,Do'kon,Kiyim-kechak,3,"Narxlar bozor bilan deyarli bir xil, ammo mening o'lchamim tugab qolgan ekan. yomon ham emas, zo'r ham emas.",neutral
+84,2026-07-10,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,2,"Meva-sabzavotlar ezilgan va sifatsiz — sotuvchi mijoz bilan qo’pol gaplashdi, boshqa bu do’konga kirmayman.",negative
+85,2026-07-11,Texnomart,Do'kon,Elektronika,1,"Kiyim bir yuvishda rangi chiqib ketdi. qaytarib berish xizmati juda yomon, boshqa bu do’konga kirmayman.",negative
+86,2026-07-11,Mediapark,Do'kon,Elektronika,1,"Sotib olgan texnikam 2 kunda buzilib qoldi, sotuvchi mijoz bilan qo'pol gaplashdi.",negative
+87,2026-07-11,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,Non va pishiriqlar bo'limi juda zo'r — do'kon ichi keng va tartibli. xariddan juda mamnunman.,positive
+88,2026-07-11,Makro,Do'kon,Supermarket,1,"Mahsulot sifati umuman yaxshi emas, sotuvchi mijoz bilan qo'pol gaplashdi. boshqa bu do'konga kirmayman.",negative
+89,2026-07-12,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Kiyimlarning matosi sifatli va tikilishi chiroyli, bo'lib to'lash shartlari qulay, hammaga tavsiya qilaman.",positive
+90,2026-07-13,Evos,Restoran,Fast Food,1,"Go'shti yaxshi pishmagan ekan, administrator qo'pol muomala qildi.",negative
+91,2026-07-13,Havas,Do'kon,Supermarket,5,"Mahsulotlar har doim yangi va sarxil, do’kon ichi keng va tartibli.",positive
+92,2026-07-13,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Ovqatlari yomon emas, ammo buyurtma sal kechikib keldi. kundalik tushlik uchun normal.",neutral
+93,2026-07-14,Korzinka,Do'kon,Supermarket,1,Meva-sabzavotlar ezilgan va sifatsiz. sotuvchi mijoz bilan qo‘pol gaplashdi.,negative
+94,2026-07-14,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,2,Kiyim bir yuvishda rangi chiqib ketdi. peshtaxtadagi narx bilan kassadagi narx mos kelmadi. tavsiya qilmayman.,negative
+95,2026-07-14,Tandir House,Restoran,Milliy taomlar,3,Ovqatlari yomon emas. ammo buyurtma sal kechikib keldi. kundalik tushlik uchun normal.,neutral
+96,2026-07-14,Evos,Restoran,Fast Food,3,"Taomlar ta‘mi o‘rtacha, ammo avtoturargoh kichkina ekan.",neutral
+97,2026-07-15,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,4,"Kofesi oddiyroq, ammo avtoturargoh kichkina ekan.",neutral
+98,2026-07-15,Terra Pro,Do'kon,Kiyim-kechak,4,Meva-sabzavotlar sifati a'lo. do'kon ichi keng va tartibli.,positive
+99,2026-07-15,Mediapark,Do'kon,Elektronika,5,Assortimenti juda keng. onlayn buyurtma o‘sha kuni yetib keldi.,positive
+100,2026-07-15,Baraka Market,Do'kon,Supermarket,5,"Non va pishiriqlar bo'limi juda zo'r, onlayn buyurtma o'sha kuni yetib keldi, doim shu do'kondan xarid qilaman.",positive
+101,2026-07-16,Terra Pro,Do'kon,Kiyim-kechak,5,"Texnika mahsulotlariga rasmiy kafolat berishdi, kassada navbat yo‘q, sifatiga gap yo‘q.",positive
+102,2026-07-16,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Lavashi yaxshi chiqqan, faqat musiqa biroz baland qo'yilgan. umuman olganda bo'ladi.",neutral
+103,2026-07-16,Beshqozon Osh Markazi,Restoran,Milliy taomlar,1,Go‘shti yaxshi pishmagan ekan. ofitsiantni 25 daqiqa kutdik. juda hafsalamiz pir bo‘ldi.,negative
+104,2026-07-16,Oqtepa Lavash,Restoran,Fast Food,4,"Taomlar ta‘mi o‘rtacha, biroq dam olish kunlari joy topish qiyin.",neutral
+105,2026-07-16,Oqtepa Lavash,Restoran,Fast Food,1,Taom sovuq va sho'r bo'lib keldi. administrator qo'pol muomala qildi. tavsiya qilmayman.,negative
+106,2026-07-16,Makro,Do'kon,Supermarket,5,"Texnika mahsulotlariga rasmiy kafolat berishdi, bo‘lib to‘lash shartlari qulay, doim shu do‘kondan xarid qilaman.",positive
+107,2026-07-17,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Menyuda tanlov yetarli, ammo buyurtma sal kechikib keldi.",neutral
+108,2026-07-17,Tandir House,Restoran,Milliy taomlar,1,Ovqatlari umuman mazali emas. administrator qo‘pol muomala qildi. narxiga umuman arzimaydi.,negative
+109,2026-07-17,Chorsu Choyxonasi,Restoran,Milliy taomlar,4,"Lavash va burgerlari juda to'yimli — xodimlar tabassum bilan kutib olishadi, albatta yana kelamiz.",positive
+110,2026-07-17,Texnomart,Do'kon,Elektronika,3,"Oddiy supermarket. faqat sotuvchilar biroz band ko’rindi, uyga yaqin bo’lgani uchun kirib turaman.",neutral
+111,2026-07-18,Evos,Restoran,Fast Food,3,Ovqatlari yomon emas. biroq dam olish kunlari joy topish qiyin. kundalik tushlik uchun normal.,neutral
+112,2026-07-18,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,2,"Taom sovuq va sho'r bo'lib keldi — xizmat ko'rsatish juda sekin va yomon, tavsiya qilmayman.",negative
+113,2026-07-18,Tandir House,Restoran,Milliy taomlar,2,"Kofesi suvdek bemaza, administrator qo‘pol muomala qildi.",negative
+114,2026-07-19,Korzinka,Do'kon,Supermarket,4,Meva-sabzavotlar sifati a‘lo. onlayn buyurtma o‘sha kuni yetib keldi.,positive
+115,2026-07-19,Safia Qandolatchilik,Restoran,Kafe & Qandolat,1,Oshning guruchi ezilib ketgan. stollar kir va idishlar yaxshi yuvilmagan.,negative
+116,2026-07-19,Oqtepa Lavash,Restoran,Fast Food,3,Ovqatlari yomon emas. ammo buyurtma sal kechikib keldi. alohida ajralib turadigan jihati yo'q.,neutral
+117,2026-07-20,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,"Sotib olgan texnikam 2 kunda buzilib qoldi, do‘kon ichi tartibsiz va yoqimsiz hid bor. narxlari haddan tashqari qimmat.",negative
+118,2026-07-20,Mediapark,Do'kon,Elektronika,3,"Mahsulotlar sifati o‘rtacha. lekin kechqurun kassada biroz navbat bo‘ladi, kundalik xaridlar uchun bo‘ladi.",neutral
+119,2026-07-20,Korzinka,Do'kon,Supermarket,5,Meva-sabzavotlar sifati a'lo. narxlar hamyonbop va chegirmalar ko'p.,positive
+120,2026-07-20,Beshqozon Osh Markazi,Restoran,Milliy taomlar,4,"Porsiyasi me'yorida. lekin xodimlar soni kamroq ko'rindi, alohida ajralib turadigan jihati yo'q.",neutral
+121,2026-07-20,Terra Pro,Do'kon,Kiyim-kechak,5,"Mahsulotlar har doim yangi va sarxil — kassada navbat yo'q, xariddan juda mamnunman.",positive
+122,2026-07-20,Texnomart,Do'kon,Elektronika,1,Muddati o‘tgan mahsulotni sotishayotgan ekan. peshtaxtadagi narx bilan kassadagi narx mos kelmadi.,negative
+123,2026-07-21,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,"Mahsulotlar sifati o’rtacha, faqat sotuvchilar biroz band ko’rindi, uyga yaqin bo’lgani uchun kirib turaman.",neutral
+124,2026-07-21,Korzinka,Do'kon,Supermarket,1,"Mahsulot sifati umuman yaxshi emas. qaytarib berish xizmati juda yomon, tavsiya qilmayman.",negative
+125,2026-07-21,Korzinka,Do'kon,Supermarket,5,"Texnika mahsulotlariga rasmiy kafolat berishdi. kassada navbat yo‘q, rahmat, barakalla!.",positive
+126,2026-07-21,Evos,Restoran,Fast Food,3,"Lavashi yaxshi chiqqan, faqat musiqa biroz baland qo‘yilgan, umuman olganda bo‘ladi.",neutral
+127,2026-07-22,Baraka Market,Do'kon,Supermarket,5,"Assortimenti juda keng, narxlar hamyonbop va chegirmalar ko’p. doim shu do’kondan xarid qilaman.",positive
+128,2026-07-23,Safia Qandolatchilik,Restoran,Kafe & Qandolat,4,"Osh va shashliklari og‘izda eriydi, buyurtmamiz 10 daqiqada tayyor bo‘ldi.",positive
+129,2026-07-23,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,"Lavash va burgerlari juda to‘yimli — stollar har doim toza va ozoda, interyeri shinam va yorug‘.",positive
+130,2026-07-23,Tandir House,Restoran,Milliy taomlar,4,Manti va somsalari uy taomidek mazali — yetkazib berish juda tez ishladi. do’stlar bilan borishga zo’r joy.,positive
+131,2026-07-24,Oqtepa Lavash,Restoran,Fast Food,2,"Oshning guruchi ezilib ketgan, ofitsiantni 25 daqiqa kutdik.",negative
+132,2026-07-24,Beshqozon Osh Markazi,Restoran,Milliy taomlar,4,"Menyuda tanlov yetarli, lekin xodimlar soni kamroq ko‘rindi.",neutral
+133,2026-07-24,Texnomart,Do'kon,Elektronika,1,Muddati o‘tgan mahsulotni sotishayotgan ekan — do‘kon ichi tartibsiz va yoqimsiz hid bor. pulga achinadi odam.,negative
+134,2026-07-24,Bon! Kafe,Restoran,Kafe & Qandolat,5,"Manti va somsalari uy taomidek mazali — stollar har doim toza va ozoda, do'stlar bilan borishga zo'r joy.",positive
+135,2026-07-24,Bon! Kafe,Restoran,Kafe & Qandolat,1,"Kofesi suvdek bemaza — stollar kir va idishlar yaxshi yuvilmagan, asabimiz buzildi.",negative
+136,2026-07-25,Makro,Do'kon,Supermarket,5,"Kiyimlarning matosi sifatli va tikilishi chiroyli, sotuvchilar juda muloyim va yordamga tayyor, hammaga tavsiya qilaman.",positive
+137,2026-07-25,Oqtepa Lavash,Restoran,Fast Food,2,"Ovqatlari umuman mazali emas — stollar kir va idishlar yaxshi yuvilmagan, asabimiz buzildi.",negative
+138,2026-07-26,Bon! Kafe,Restoran,Kafe & Qandolat,1,Taom sifati juda yomon. hisobda ortiqcha summa qo'shib yozishibdi.,negative
+139,2026-07-26,Oqtepa Lavash,Restoran,Fast Food,2,"Taom sovuq va sho’r bo’lib keldi, hisobda ortiqcha summa qo’shib yozishibdi, asabimiz buzildi.",negative
+140,2026-07-27,Korzinka,Do'kon,Supermarket,1,Muddati o’tgan mahsulotni sotishayotgan ekan. do’kon ichi tartibsiz va yoqimsiz hid bor. pulga achinadi odam.,negative
+141,2026-07-27,Korzinka,Do'kon,Supermarket,3,Do'kon assortimenti yomon emas. biroq ba'zi narsalar sal qimmatroq.,neutral
+142,2026-07-27,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,"Go’shti yaxshi pishmagan ekan, administrator qo’pol muomala qildi, narxiga umuman arzimaydi.",negative
+143,2026-07-28,Bon! Kafe,Restoran,Kafe & Qandolat,1,"Taom sifati juda yomon — stollar kir va idishlar yaxshi yuvilmagan, juda hafsalamiz pir bo‘ldi.",negative
+144,2026-07-28,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,Ovqatlari umuman mazali emas — ofitsiantni 25 daqiqa kutdik. juda hafsalamiz pir bo'ldi.,negative
+145,2026-07-28,Korzinka,Do'kon,Supermarket,4,"Do'kon assortimenti yomon emas, ammo mening o'lchamim tugab qolgan ekan, o'rtacha xizmat.",neutral
+146,2026-07-29,Makro,Do'kon,Supermarket,3,"Kiyimlar ko'rinishi yaxshi, lekin yetkazib berish vaqti aniq emas. kundalik xaridlar uchun bo'ladi.",neutral
+147,2026-07-29,Korzinka,Do'kon,Supermarket,4,Assortimenti juda keng. kassada navbat yo’q.,positive
+148,2026-07-30,Mediapark,Do'kon,Elektronika,2,Muddati o’tgan mahsulotni sotishayotgan ekan. sotuvchi mijoz bilan qo’pol gaplashdi. narxlari haddan tashqari qimmat.,negative
+149,2026-07-30,Makro,Do'kon,Supermarket,1,Mahsulot sifati umuman yaxshi emas. kassada 25 daqiqa navbatda turdik.,negative
+150,2026-07-30,Makro,Do'kon,Supermarket,2,"Sotib olgan texnikam 2 kunda buzilib qoldi, sotuvchi mijoz bilan qo'pol gaplashdi. tavsiya qilmayman.",negative
+151,2026-07-30,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,"Lavash va burgerlari juda to’yimli, yetkazib berish juda tez ishladi, hammaga tavsiya qilaman.",positive
+152,2026-07-30,Terra Pro,Do'kon,Kiyim-kechak,1,Meva-sabzavotlar ezilgan va sifatsiz. do’kon ichi tartibsiz va yoqimsiz hid bor.,negative
+153,2026-07-30,Havas,Do'kon,Supermarket,5,"Kiyimlarning matosi sifatli va tikilishi chiroyli, onlayn buyurtma o’sha kuni yetib keldi. rahmat, barakalla!.",positive
+154,2026-07-31,Bon! Kafe,Restoran,Kafe & Qandolat,3,Taomlar ta‘mi o‘rtacha. faqat musiqa biroz baland qo‘yilgan. alohida ajralib turadigan jihati yo‘q.,neutral
+155,2026-08-02,Makro,Do'kon,Supermarket,3,"Narxlar bozor bilan deyarli bir xil. faqat sotuvchilar biroz band ko‘rindi, uyga yaqin bo‘lgani uchun kirib turaman.",neutral
+156,2026-08-02,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Menyuda tanlov yetarli — lekin xodimlar soni kamroq ko‘rindi. o‘rtacha baho qo‘ysa bo‘ladi.,neutral
+157,2026-08-03,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Taomlar ta'mi o'rtacha. lekin narxlari biroz balandroq.,neutral
+158,2026-08-03,Evos,Restoran,Fast Food,5,"Kofe va shirinliklari a'lo darajada, ofitsiantlar juda xushmuomala va chaqqon.",positive
+159,2026-08-03,Korzinka,Do'kon,Supermarket,1,"Muddati o'tgan mahsulotni sotishayotgan ekan, kassada 25 daqiqa navbatda turdik, narxlari haddan tashqari qimmat.",negative
+160,2026-08-04,Texnomart,Do'kon,Elektronika,2,"Kiyim bir yuvishda rangi chiqib ketdi, kassada 25 daqiqa navbatda turdik. pulga achinadi odam.",negative
+161,2026-08-05,Makro,Do'kon,Supermarket,1,Meva-sabzavotlar ezilgan va sifatsiz — kassada 25 daqiqa navbatda turdik. boshqa bu do’konga kirmayman.,negative
+162,2026-08-06,Tandir House,Restoran,Milliy taomlar,1,Go’shti yaxshi pishmagan ekan — hisobda ortiqcha summa qo’shib yozishibdi. tavsiya qilmayman.,negative
+163,2026-08-06,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,Manti va somsalari uy taomidek mazali. ofitsiantlar juda xushmuomala va chaqqon. narxlari hamyonbop.,positive
+164,2026-08-07,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Menyuda tanlov yetarli — faqat musiqa biroz baland qo‘yilgan. o‘rtacha baho qo‘ysa bo‘ladi.,neutral
+165,2026-08-08,Mediapark,Do'kon,Elektronika,2,"Muddati o'tgan mahsulotni sotishayotgan ekan. sotuvchi mijoz bilan qo'pol gaplashdi, tavsiya qilmayman.",negative
+166,2026-08-08,Korzinka,Do'kon,Supermarket,3,Mahsulotlar sifati o‘rtacha — ammo mening o‘lchamim tugab qolgan ekan. kundalik xaridlar uchun bo‘ladi.,neutral
+167,2026-08-09,Mediapark,Do'kon,Elektronika,4,"Texnika mahsulotlariga rasmiy kafolat berishdi, sotuvchilar juda muloyim va yordamga tayyor. doim shu do'kondan xarid qilaman.",positive
+168,2026-08-09,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,4,"Meva-sabzavotlar sifati a'lo, kassada navbat yo'q, rahmat, barakalla!.",positive
+169,2026-08-09,Tandir House,Restoran,Milliy taomlar,3,"Porsiyasi me'yorida — biroq dam olish kunlari joy topish qiyin, shunchaki oddiy joy.",neutral
+170,2026-08-09,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,4,"Do‘kon assortimenti yomon emas — lekin yetkazib berish vaqti aniq emas, yomon ham emas, zo‘r ham emas.",neutral
+171,2026-08-09,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,"Taomlari issiq va xushbo'y. xodimlar tabassum bilan kutib olishadi, hammaga tavsiya qilaman.",positive
+172,2026-08-09,Oqtepa Lavash,Restoran,Fast Food,3,Lavashi yaxshi chiqqan. biroq dam olish kunlari joy topish qiyin.,neutral
+173,2026-08-10,Makro,Do'kon,Supermarket,3,Oddiy supermarket. biroq ba‘zi narsalar sal qimmatroq. o‘rtacha xizmat.,neutral
+174,2026-08-10,Tandir House,Restoran,Milliy taomlar,3,"Ovqatlari yomon emas — ammo avtoturargoh kichkina ekan, shunchaki oddiy joy.",neutral
+175,2026-08-10,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,"Ovqatlari juda mazali, xodimlar tabassum bilan kutib olishadi, hammaga tavsiya qilaman.",positive
+176,2026-08-11,Safia Qandolatchilik,Restoran,Kafe & Qandolat,2,"Kofesi suvdek bemaza, yetkazib berish bir yarim soatga kechikdi, boshqa bu yerga kelmaymiz.",negative
+177,2026-08-11,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,"Kiyim bir yuvishda rangi chiqib ketdi, peshtaxtadagi narx bilan kassadagi narx mos kelmadi.",negative
+178,2026-08-11,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,"Oshning guruchi ezilib ketgan, hisobda ortiqcha summa qo'shib yozishibdi.",negative
+179,2026-08-11,Oqtepa Lavash,Restoran,Fast Food,3,"Taomlar ta‘mi o‘rtacha — ammo buyurtma sal kechikib keldi, o‘rtacha baho qo‘ysa bo‘ladi.",neutral
+180,2026-08-12,Havas,Do'kon,Supermarket,4,"Non va pishiriqlar bo‘limi juda zo‘r, kassada navbat yo‘q, rahmat, barakalla!.",positive
+181,2026-08-12,Makro,Do'kon,Supermarket,4,"Non va pishiriqlar bo‘limi juda zo‘r. sotuvchilar juda muloyim va yordamga tayyor, doim shu do‘kondan xarid qilaman.",positive
+182,2026-08-12,Oqtepa Lavash,Restoran,Fast Food,5,Taomlari issiq va xushbo’y. xodimlar tabassum bilan kutib olishadi.,positive
+183,2026-08-13,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,Lavash va burgerlari juda to'yimli. buyurtmamiz 10 daqiqada tayyor bo'ldi. narxlari hamyonbop.,positive
+184,2026-08-13,Korzinka,Do'kon,Supermarket,5,Meva-sabzavotlar sifati a‘lo — onlayn buyurtma o‘sha kuni yetib keldi. hammaga tavsiya qilaman.,positive
+185,2026-08-14,Tandir House,Restoran,Milliy taomlar,4,"Manti va somsalari uy taomidek mazali, stollar har doim toza va ozoda, oilaviy tushlik qilish uchun ajoyib joy.",positive
+186,2026-08-14,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,"Taom sovuq va sho’r bo’lib keldi, xizmat ko’rsatish juda sekin va yomon. asabimiz buzildi.",negative
+187,2026-08-15,Oqtepa Lavash,Restoran,Fast Food,5,"Osh va shashliklari og‘izda eriydi. stollar har doim toza va ozoda, do‘stlar bilan borishga zo‘r joy.",positive
+188,2026-08-15,Texnomart,Do'kon,Elektronika,2,Muddati o‘tgan mahsulotni sotishayotgan ekan — peshtaxtadagi narx bilan kassadagi narx mos kelmadi. narxlari haddan tashqari qimmat.,negative
+189,2026-08-15,Texnomart,Do'kon,Elektronika,2,"Meva-sabzavotlar ezilgan va sifatsiz, sotuvchi mijoz bilan qo'pol gaplashdi.",negative
+190,2026-08-16,Mediapark,Do'kon,Elektronika,1,"Sotib olgan texnikam 2 kunda buzilib qoldi, kassada 25 daqiqa navbatda turdik. pulga achinadi odam.",negative
+191,2026-08-16,Tandir House,Restoran,Milliy taomlar,3,Taomlar ta’mi o’rtacha — lekin narxlari biroz balandroq. alohida ajralib turadigan jihati yo’q.,neutral
+192,2026-08-17,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,"Kiyim bir yuvishda rangi chiqib ketdi, qaytarib berish xizmati juda yomon.",negative
+193,2026-08-17,Bon! Kafe,Restoran,Kafe & Qandolat,1,"Go‘shti yaxshi pishmagan ekan. xizmat ko‘rsatish juda sekin va yomon, boshqa bu yerga kelmaymiz.",negative
+194,2026-08-17,Evos,Restoran,Fast Food,5,"Lavash va burgerlari juda to‘yimli. yetkazib berish juda tez ishladi, oilaviy tushlik qilish uchun ajoyib joy.",positive
+195,2026-08-17,Evos,Restoran,Fast Food,1,"Kofesi suvdek bemaza — ofitsiantni 25 daqiqa kutdik, tavsiya qilmayman.",negative
+196,2026-08-17,Korzinka,Do'kon,Supermarket,1,"Mahsulot sifati umuman yaxshi emas — qaytarib berish xizmati juda yomon, boshqa bu do‘konga kirmayman.",negative
+197,2026-08-17,Havas,Do'kon,Supermarket,5,"Mahsulotlar har doim yangi va sarxil, do‘kon ichi keng va tartibli.",positive
+198,2026-08-18,Korzinka,Do'kon,Supermarket,1,Kiyim bir yuvishda rangi chiqib ketdi. peshtaxtadagi narx bilan kassadagi narx mos kelmadi. boshqa bu do’konga kirmayman.,negative
+199,2026-08-18,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,2,Kofesi suvdek bemaza. xizmat ko’rsatish juda sekin va yomon. juda hafsalamiz pir bo’ldi.,negative
+200,2026-08-19,Baraka Market,Do'kon,Supermarket,4,Assortimenti juda keng. bo'lib to'lash shartlari qulay.,positive
+201,2026-08-19,Evos,Restoran,Fast Food,5,Osh va shashliklari og'izda eriydi. buyurtmamiz 10 daqiqada tayyor bo'ldi.,positive
+202,2026-08-19,Korzinka,Do'kon,Supermarket,5,Kiyimlarning matosi sifatli va tikilishi chiroyli — sotuvchilar juda muloyim va yordamga tayyor. doim shu do‘kondan xarid qilaman.,positive
+203,2026-08-19,Texnomart,Do'kon,Elektronika,3,"Narxlar bozor bilan deyarli bir xil, lekin yetkazib berish vaqti aniq emas. uyga yaqin bo'lgani uchun kirib turaman.",neutral
+204,2026-08-19,Texnomart,Do'kon,Elektronika,3,"Narxlar bozor bilan deyarli bir xil. lekin kechqurun kassada biroz navbat bo’ladi, uyga yaqin bo’lgani uchun kirib turaman.",neutral
+205,2026-08-20,Mediapark,Do'kon,Elektronika,1,Muddati o’tgan mahsulotni sotishayotgan ekan. kassada 25 daqiqa navbatda turdik. boshqa bu do’konga kirmayman.,negative
+206,2026-08-20,Makro,Do'kon,Supermarket,4,"Meva-sabzavotlar sifati a’lo — do’kon ichi keng va tartibli, rahmat, barakalla!.",positive
+207,2026-08-20,Texnomart,Do'kon,Elektronika,3,"Kiyimlar ko’rinishi yaxshi, lekin kechqurun kassada biroz navbat bo’ladi, kundalik xaridlar uchun bo’ladi.",neutral
+208,2026-08-20,Texnomart,Do'kon,Elektronika,5,"Non va pishiriqlar bo'limi juda zo'r, sotuvchilar juda muloyim va yordamga tayyor.",positive
+209,2026-08-21,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Assortimenti juda keng, kassada navbat yo‘q.",positive
+210,2026-08-21,Korzinka,Do'kon,Supermarket,1,"Sotib olgan texnikam 2 kunda buzilib qoldi, qaytarib berish xizmati juda yomon, boshqa bu do‘konga kirmayman.",negative
+211,2026-08-21,Evos,Restoran,Fast Food,4,"Manti va somsalari uy taomidek mazali — yetkazib berish juda tez ishladi, do‘stlar bilan borishga zo‘r joy.",positive
+212,2026-08-22,Chorsu Choyxonasi,Restoran,Milliy taomlar,3,Ovqatlari yomon emas. ammo avtoturargoh kichkina ekan.,neutral
+213,2026-08-22,Texnomart,Do'kon,Elektronika,3,Mahsulotlar sifati o‘rtacha — lekin kechqurun kassada biroz navbat bo‘ladi. o‘rtacha xizmat.,neutral
+214,2026-08-22,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,4,"Oddiy supermarket, faqat sotuvchilar biroz band ko’rindi, o’rtacha xizmat.",neutral
+215,2026-08-22,Texnomart,Do'kon,Elektronika,4,"Mahsulotlar sifati o’rtacha, lekin kechqurun kassada biroz navbat bo’ladi. yomon ham emas, zo’r ham emas.",neutral
+216,2026-08-22,Havas,Do'kon,Supermarket,5,"Texnika mahsulotlariga rasmiy kafolat berishdi — narxlar hamyonbop va chegirmalar ko'p. rahmat, barakalla!.",positive
+217,2026-08-23,Tandir House,Restoran,Milliy taomlar,5,"Lavash va burgerlari juda to‘yimli, ofitsiantlar juda xushmuomala va chaqqon.",positive
+218,2026-08-23,Mediapark,Do'kon,Elektronika,5,"Mahsulotlar har doim yangi va sarxil. do'kon ichi keng va tartibli, hammaga tavsiya qilaman.",positive
+219,2026-08-23,Chorsu Choyxonasi,Restoran,Milliy taomlar,4,"Ovqatlari juda mazali, stollar har doim toza va ozoda, oilaviy tushlik qilish uchun ajoyib joy.",positive
+220,2026-08-24,Makro,Do'kon,Supermarket,3,"Mahsulotlar sifati o‘rtacha. faqat sotuvchilar biroz band ko‘rindi, o‘rtacha xizmat.",neutral
+221,2026-08-24,Terra Pro,Do'kon,Kiyim-kechak,4,"Mahsulotlar har doim yangi va sarxil, onlayn buyurtma o‘sha kuni yetib keldi. rahmat, barakalla!.",positive
+222,2026-08-24,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Lavashi yaxshi chiqqan, faqat musiqa biroz baland qo‘yilgan.",neutral
+223,2026-08-24,Mediapark,Do'kon,Elektronika,2,"Sotib olgan texnikam 2 kunda buzilib qoldi — sotuvchi mijoz bilan qo’pol gaplashdi, pulga achinadi odam.",negative
+224,2026-08-24,Bon! Kafe,Restoran,Kafe & Qandolat,1,"Taom sovuq va sho’r bo’lib keldi. hisobda ortiqcha summa qo’shib yozishibdi, boshqa bu yerga kelmaymiz.",negative
+225,2026-08-25,Makro,Do'kon,Supermarket,4,"Meva-sabzavotlar sifati a’lo, sotuvchilar juda muloyim va yordamga tayyor, sifatiga gap yo’q.",positive
+226,2026-08-25,Tandir House,Restoran,Milliy taomlar,4,Kofe va shirinliklari a‘lo darajada. ofitsiantlar juda xushmuomala va chaqqon.,positive
+227,2026-08-26,Oqtepa Lavash,Restoran,Fast Food,1,Taom sovuq va sho‘r bo‘lib keldi. ofitsiantni 25 daqiqa kutdik.,negative
+228,2026-08-26,Tandir House,Restoran,Milliy taomlar,5,Osh va shashliklari og’izda eriydi. xodimlar tabassum bilan kutib olishadi. narxlari hamyonbop.,positive
+229,2026-08-26,Oqtepa Lavash,Restoran,Fast Food,3,"Kofesi oddiyroq — lekin xodimlar soni kamroq ko’rindi, shunchaki oddiy joy.",neutral
+230,2026-08-26,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,Sotib olgan texnikam 2 kunda buzilib qoldi. do'kon ichi tartibsiz va yoqimsiz hid bor. pulga achinadi odam.,negative
+231,2026-08-26,Oqtepa Lavash,Restoran,Fast Food,1,Go‘shti yaxshi pishmagan ekan. ofitsiantni 25 daqiqa kutdik. asabimiz buzildi.,negative
+232,2026-08-27,Terra Pro,Do'kon,Kiyim-kechak,3,Do‘kon assortimenti yomon emas — biroq ba‘zi narsalar sal qimmatroq. kundalik xaridlar uchun bo‘ladi.,neutral
+233,2026-08-27,Beshqozon Osh Markazi,Restoran,Milliy taomlar,1,"Taom sifati juda yomon. stollar kir va idishlar yaxshi yuvilmagan, boshqa bu yerga kelmaymiz.",negative
+234,2026-08-27,Evos,Restoran,Fast Food,5,Taomlari issiq va xushbo'y — yetkazib berish juda tez ishladi. do'stlar bilan borishga zo'r joy.,positive
+235,2026-08-28,Mediapark,Do'kon,Elektronika,1,"Sotib olgan texnikam 2 kunda buzilib qoldi. peshtaxtadagi narx bilan kassadagi narx mos kelmadi, mijozlarga hurmat yo'q ekan.",negative
+236,2026-08-28,Evos,Restoran,Fast Food,1,Kofesi suvdek bemaza — xizmat ko'rsatish juda sekin va yomon. boshqa bu yerga kelmaymiz.,negative
+237,2026-08-28,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,"Oshning guruchi ezilib ketgan, xizmat ko'rsatish juda sekin va yomon.",negative
+238,2026-08-29,Oqtepa Lavash,Restoran,Fast Food,1,"Taom sifati juda yomon, hisobda ortiqcha summa qo'shib yozishibdi. asabimiz buzildi.",negative
+239,2026-08-29,Havas,Do'kon,Supermarket,1,"Sotib olgan texnikam 2 kunda buzilib qoldi. qaytarib berish xizmati juda yomon, narxlari haddan tashqari qimmat.",negative
+240,2026-08-30,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,Kaboblari yumshoq va sersuv. yetkazib berish juda tez ishladi.,positive
+241,2026-08-30,Terra Pro,Do'kon,Kiyim-kechak,3,Mahsulotlar sifati o‘rtacha. biroq ba‘zi narsalar sal qimmatroq.,neutral
+242,2026-08-30,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Meva-sabzavotlar sifati a’lo. onlayn buyurtma o’sha kuni yetib keldi, doim shu do’kondan xarid qilaman.",positive
+243,2026-08-31,Evos,Restoran,Fast Food,4,Taomlari issiq va xushbo'y. xodimlar tabassum bilan kutib olishadi.,positive
+244,2026-08-31,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,Menyuda tanlov yetarli. biroq dam olish kunlari joy topish qiyin.,neutral
+245,2026-08-31,Bon! Kafe,Restoran,Kafe & Qandolat,4,Lavashi yaxshi chiqqan. lekin xodimlar soni kamroq ko'rindi. o'rtacha baho qo'ysa bo'ladi.,neutral
+246,2026-08-31,Makro,Do'kon,Supermarket,5,"Texnika mahsulotlariga rasmiy kafolat berishdi — bo‘lib to‘lash shartlari qulay, sifatiga gap yo‘q.",positive
+247,2026-09-01,Bon! Kafe,Restoran,Kafe & Qandolat,1,Taom sifati juda yomon. yetkazib berish bir yarim soatga kechikdi.,negative
+248,2026-09-01,Baraka Market,Do'kon,Supermarket,1,"Mahsulot sifati umuman yaxshi emas. peshtaxtadagi narx bilan kassadagi narx mos kelmadi, boshqa bu do’konga kirmayman.",negative
+249,2026-09-02,Chorsu Choyxonasi,Restoran,Milliy taomlar,3,"Menyuda tanlov yetarli — biroq dam olish kunlari joy topish qiyin, o‘rtacha baho qo‘ysa bo‘ladi.",neutral
+250,2026-09-02,Terra Pro,Do'kon,Kiyim-kechak,5,Kiyimlarning matosi sifatli va tikilishi chiroyli. narxlar hamyonbop va chegirmalar ko’p.,positive
+251,2026-09-02,Tandir House,Restoran,Milliy taomlar,1,"Taom sovuq va sho’r bo’lib keldi, stollar kir va idishlar yaxshi yuvilmagan. tavsiya qilmayman.",negative
+252,2026-09-03,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,Kofesi oddiyroq — faqat musiqa biroz baland qo'yilgan. o'rtacha baho qo'ysa bo'ladi.,neutral
+253,2026-09-03,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,"Ovqatlari yomon emas — ammo avtoturargoh kichkina ekan, o’rtacha baho qo’ysa bo’ladi.",neutral
+254,2026-09-04,Terra Pro,Do'kon,Kiyim-kechak,1,"Sotib olgan texnikam 2 kunda buzilib qoldi, sotuvchi mijoz bilan qo’pol gaplashdi, boshqa bu do’konga kirmayman.",negative
+255,2026-09-04,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,"Menyuda tanlov yetarli — faqat musiqa biroz baland qo'yilgan, alohida ajralib turadigan jihati yo'q.",neutral
+256,2026-09-04,Evos,Restoran,Fast Food,1,Go’shti yaxshi pishmagan ekan. administrator qo’pol muomala qildi.,negative
+257,2026-09-05,Baraka Market,Do'kon,Supermarket,3,Oddiy supermarket — faqat sotuvchilar biroz band ko'rindi. uyga yaqin bo'lgani uchun kirib turaman.,neutral
+258,2026-09-06,Tandir House,Restoran,Milliy taomlar,1,Kofesi suvdek bemaza. administrator qo‘pol muomala qildi.,negative
+259,2026-09-06,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Lavash va burgerlari juda to‘yimli, yetkazib berish juda tez ishladi. albatta yana kelamiz.",positive
+260,2026-09-06,Mediapark,Do'kon,Elektronika,1,"Mahsulot sifati umuman yaxshi emas, qaytarib berish xizmati juda yomon, narxlari haddan tashqari qimmat.",negative
+261,2026-09-06,Baraka Market,Do'kon,Supermarket,3,"Mahsulotlar sifati o'rtacha, biroq ba'zi narsalar sal qimmatroq.",neutral
+262,2026-09-07,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Taomlari issiq va xushbo'y, yetkazib berish juda tez ishladi, do'stlar bilan borishga zo'r joy.",positive
+263,2026-09-08,Safia Qandolatchilik,Restoran,Kafe & Qandolat,1,"Ovqatlari umuman mazali emas, ofitsiantni 25 daqiqa kutdik.",negative
+264,2026-09-08,Havas,Do'kon,Supermarket,1,Sotib olgan texnikam 2 kunda buzilib qoldi. kassada 25 daqiqa navbatda turdik.,negative
+265,2026-09-08,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Manti va somsalari uy taomidek mazali, ofitsiantlar juda xushmuomala va chaqqon.",positive
+266,2026-09-09,Tandir House,Restoran,Milliy taomlar,1,"Taom sifati juda yomon. hisobda ortiqcha summa qo'shib yozishibdi, asabimiz buzildi.",negative
+267,2026-09-09,Havas,Do'kon,Supermarket,2,"Kiyim bir yuvishda rangi chiqib ketdi. peshtaxtadagi narx bilan kassadagi narx mos kelmadi, boshqa bu do'konga kirmayman.",negative
+268,2026-09-09,Texnomart,Do'kon,Elektronika,3,"Do‘kon assortimenti yomon emas — lekin kechqurun kassada biroz navbat bo‘ladi, yomon ham emas, zo‘r ham emas.",neutral
+269,2026-09-09,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,"Go'shti yaxshi pishmagan ekan, ofitsiantni 25 daqiqa kutdik.",negative
+270,2026-09-10,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,"Manti va somsalari uy taomidek mazali. yetkazib berish juda tez ishladi, narxlari hamyonbop.",positive
+271,2026-09-10,Tandir House,Restoran,Milliy taomlar,3,Ovqatlari yomon emas. biroq dam olish kunlari joy topish qiyin. alohida ajralib turadigan jihati yo'q.,neutral
+272,2026-09-10,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,Narxlar bozor bilan deyarli bir xil — lekin kechqurun kassada biroz navbat bo‘ladi. o‘rtacha xizmat.,neutral
+273,2026-09-10,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Meva-sabzavotlar sifati a'lo, kassada navbat yo'q.",positive
+274,2026-09-10,Havas,Do'kon,Supermarket,1,"Kiyim bir yuvishda rangi chiqib ketdi — sotuvchi mijoz bilan qo‘pol gaplashdi, tavsiya qilmayman.",negative
+275,2026-09-10,Tandir House,Restoran,Milliy taomlar,2,Go‘shti yaxshi pishmagan ekan. administrator qo‘pol muomala qildi.,negative
+276,2026-09-11,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,"Muddati o‘tgan mahsulotni sotishayotgan ekan, peshtaxtadagi narx bilan kassadagi narx mos kelmadi, narxlari haddan tashqari qimmat.",negative
+277,2026-09-11,Bon! Kafe,Restoran,Kafe & Qandolat,4,Taomlari issiq va xushbo‘y — stollar har doim toza va ozoda. albatta yana kelamiz.,positive
+278,2026-09-12,Korzinka,Do'kon,Supermarket,5,"Non va pishiriqlar bo‘limi juda zo‘r, sotuvchilar juda muloyim va yordamga tayyor. hammaga tavsiya qilaman.",positive
+279,2026-09-13,Chorsu Choyxonasi,Restoran,Milliy taomlar,4,Ovqatlari juda mazali. xodimlar tabassum bilan kutib olishadi. narxlari hamyonbop.,positive
+280,2026-09-13,Havas,Do'kon,Supermarket,3,"Mahsulotlar sifati o'rtacha, lekin kechqurun kassada biroz navbat bo'ladi, o'rtacha xizmat.",neutral
+281,2026-09-13,Mediapark,Do'kon,Elektronika,1,"Kiyim bir yuvishda rangi chiqib ketdi, do’kon ichi tartibsiz va yoqimsiz hid bor. tavsiya qilmayman.",negative
+282,2026-09-14,Havas,Do'kon,Supermarket,4,"Assortimenti juda keng — sotuvchilar juda muloyim va yordamga tayyor, doim shu do’kondan xarid qilaman.",positive
+283,2026-09-15,Terra Pro,Do'kon,Kiyim-kechak,4,"Texnika mahsulotlariga rasmiy kafolat berishdi — kassada navbat yo'q, doim shu do'kondan xarid qilaman.",positive
+284,2026-09-15,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,Meva-sabzavotlar ezilgan va sifatsiz — do’kon ichi tartibsiz va yoqimsiz hid bor. narxlari haddan tashqari qimmat.,negative
+285,2026-09-15,Oqtepa Lavash,Restoran,Fast Food,1,Go‘shti yaxshi pishmagan ekan — stollar kir va idishlar yaxshi yuvilmagan. juda hafsalamiz pir bo‘ldi.,negative
+286,2026-09-15,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Assortimenti juda keng. narxlar hamyonbop va chegirmalar ko‘p, sifatiga gap yo‘q.",positive
+287,2026-09-15,Tandir House,Restoran,Milliy taomlar,4,"Kofesi oddiyroq. ammo avtoturargoh kichkina ekan, o‘rtacha baho qo‘ysa bo‘ladi.",neutral
+288,2026-09-15,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,Lavashi yaxshi chiqqan — ammo buyurtma sal kechikib keldi. umuman olganda bo‘ladi.,neutral
+289,2026-09-16,Baraka Market,Do'kon,Supermarket,1,Muddati o‘tgan mahsulotni sotishayotgan ekan. sotuvchi mijoz bilan qo‘pol gaplashdi. boshqa bu do‘konga kirmayman.,negative
+290,2026-09-16,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Menyuda tanlov yetarli. faqat musiqa biroz baland qo‘yilgan. umuman olganda bo‘ladi.,neutral
+291,2026-09-16,Makro,Do'kon,Supermarket,4,"Mahsulotlar sifati o’rtacha — biroq ba’zi narsalar sal qimmatroq. yomon ham emas, zo’r ham emas.",neutral
+292,2026-09-17,Makro,Do'kon,Supermarket,3,"Mahsulotlar sifati o’rtacha, biroq ba’zi narsalar sal qimmatroq, uyga yaqin bo’lgani uchun kirib turaman.",neutral
+293,2026-09-17,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,Taomlari issiq va xushbo’y — buyurtmamiz 10 daqiqada tayyor bo’ldi. narxlari hamyonbop.,positive
+294,2026-09-18,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,Osh va shashliklari og'izda eriydi. xizmat ko'rsatish darajasi yuqori.,positive
+295,2026-09-18,Bon! Kafe,Restoran,Kafe & Qandolat,5,"Osh va shashliklari og‘izda eriydi, ofitsiantlar juda xushmuomala va chaqqon. oilaviy tushlik qilish uchun ajoyib joy.",positive
+296,2026-09-20,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Texnika mahsulotlariga rasmiy kafolat berishdi, kassada navbat yo‘q.",positive
+297,2026-09-20,Terra Pro,Do'kon,Kiyim-kechak,4,Texnika mahsulotlariga rasmiy kafolat berishdi. bo’lib to’lash shartlari qulay. sifatiga gap yo’q.,positive
+298,2026-09-20,Korzinka,Do'kon,Supermarket,5,"Mahsulotlar har doim yangi va sarxil. bo’lib to’lash shartlari qulay, sifatiga gap yo’q.",positive
+299,2026-09-20,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,"Oshning guruchi ezilib ketgan. ofitsiantni 25 daqiqa kutdik, juda hafsalamiz pir bo‘ldi.",negative
+300,2026-09-20,Terra Pro,Do'kon,Kiyim-kechak,3,"Mahsulotlar sifati o’rtacha, lekin kechqurun kassada biroz navbat bo’ladi, kundalik xaridlar uchun bo’ladi.",neutral
+301,2026-09-20,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,Do‘kon assortimenti yomon emas. faqat sotuvchilar biroz band ko‘rindi.,neutral
+302,2026-09-20,Oqtepa Lavash,Restoran,Fast Food,2,"Taom sovuq va sho’r bo’lib keldi, hisobda ortiqcha summa qo’shib yozishibdi. juda hafsalamiz pir bo’ldi.",negative
+303,2026-09-21,Bon! Kafe,Restoran,Kafe & Qandolat,1,"Ovqatlari umuman mazali emas — administrator qo‘pol muomala qildi, asabimiz buzildi.",negative
+304,2026-09-21,Terra Pro,Do'kon,Kiyim-kechak,5,"Non va pishiriqlar bo’limi juda zo’r, sotuvchilar juda muloyim va yordamga tayyor.",positive
+305,2026-09-22,Oqtepa Lavash,Restoran,Fast Food,1,"Oshning guruchi ezilib ketgan. stollar kir va idishlar yaxshi yuvilmagan, boshqa bu yerga kelmaymiz.",negative
+306,2026-09-22,Safia Qandolatchilik,Restoran,Kafe & Qandolat,1,Ovqatlari umuman mazali emas — stollar kir va idishlar yaxshi yuvilmagan. boshqa bu yerga kelmaymiz.,negative
+307,2026-09-22,Evos,Restoran,Fast Food,3,Menyuda tanlov yetarli. faqat musiqa biroz baland qo'yilgan. shunchaki oddiy joy.,neutral
+308,2026-09-22,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Kiyimlarning matosi sifatli va tikilishi chiroyli, kassada navbat yo’q, rahmat, barakalla!.",positive
+309,2026-09-23,Evos,Restoran,Fast Food,5,"Osh va shashliklari og’izda eriydi, yetkazib berish juda tez ishladi, interyeri shinam va yorug’.",positive
+310,2026-09-23,Beshqozon Osh Markazi,Restoran,Milliy taomlar,4,Kaboblari yumshoq va sersuv. buyurtmamiz 10 daqiqada tayyor bo'ldi. narxlari hamyonbop.,positive
+311,2026-09-23,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,Taom sovuq va sho‘r bo‘lib keldi. administrator qo‘pol muomala qildi.,negative
+312,2026-09-23,Korzinka,Do'kon,Supermarket,5,"Mahsulotlar har doim yangi va sarxil, onlayn buyurtma o’sha kuni yetib keldi, doim shu do’kondan xarid qilaman.",positive
+313,2026-09-23,Makro,Do'kon,Supermarket,1,Kiyim bir yuvishda rangi chiqib ketdi — kassada 25 daqiqa navbatda turdik. narxlari haddan tashqari qimmat.,negative
+314,2026-09-24,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,Manti va somsalari uy taomidek mazali. xodimlar tabassum bilan kutib olishadi. narxlari hamyonbop.,positive
+315,2026-09-24,Makro,Do'kon,Supermarket,4,"Non va pishiriqlar bo'limi juda zo'r. bo'lib to'lash shartlari qulay. rahmat, barakalla!.",positive
+316,2026-09-25,Chorsu Choyxonasi,Restoran,Milliy taomlar,3,Porsiyasi me’yorida — lekin narxlari biroz balandroq. o’rtacha baho qo’ysa bo’ladi.,neutral
+317,2026-09-25,Korzinka,Do'kon,Supermarket,5,"Meva-sabzavotlar sifati a'lo, bo'lib to'lash shartlari qulay.",positive
+318,2026-09-25,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Osh va shashliklari og'izda eriydi, xizmat ko'rsatish darajasi yuqori, do'stlar bilan borishga zo'r joy.",positive
+319,2026-09-26,Bon! Kafe,Restoran,Kafe & Qandolat,5,"Manti va somsalari uy taomidek mazali, xizmat ko'rsatish darajasi yuqori.",positive
+320,2026-09-26,Havas,Do'kon,Supermarket,5,"Non va pishiriqlar bo’limi juda zo’r — bo’lib to’lash shartlari qulay, xariddan juda mamnunman.",positive
+321,2026-09-26,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,"Kiyimlar ko'rinishi yaxshi — biroq ba'zi narsalar sal qimmatroq, yomon ham emas, zo'r ham emas.",neutral
+322,2026-09-26,Evos,Restoran,Fast Food,1,"Taom sovuq va sho’r bo’lib keldi, ofitsiantni 25 daqiqa kutdik. tavsiya qilmayman.",negative
+323,2026-09-26,Baraka Market,Do'kon,Supermarket,1,Kiyim bir yuvishda rangi chiqib ketdi. qaytarib berish xizmati juda yomon.,negative
+324,2026-09-26,Beshqozon Osh Markazi,Restoran,Milliy taomlar,2,"Taom sovuq va sho'r bo'lib keldi, ofitsiantni 25 daqiqa kutdik, asabimiz buzildi.",negative
+325,2026-09-27,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,Muddati o‘tgan mahsulotni sotishayotgan ekan. kassada 25 daqiqa navbatda turdik.,negative
+326,2026-09-27,Safia Qandolatchilik,Restoran,Kafe & Qandolat,4,"Kofesi oddiyroq, ammo buyurtma sal kechikib keldi.",neutral
+327,2026-09-27,Oqtepa Lavash,Restoran,Fast Food,3,Porsiyasi me’yorida — ammo buyurtma sal kechikib keldi. alohida ajralib turadigan jihati yo’q.,neutral
+328,2026-09-27,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,4,"Narxlar bozor bilan deyarli bir xil — faqat sotuvchilar biroz band ko‘rindi, o‘rtacha xizmat.",neutral
+329,2026-09-27,Havas,Do'kon,Supermarket,3,"Do’kon assortimenti yomon emas — biroq ba’zi narsalar sal qimmatroq, kundalik xaridlar uchun bo’ladi.",neutral
+330,2026-09-27,Baraka Market,Do'kon,Supermarket,5,"Texnika mahsulotlariga rasmiy kafolat berishdi — sotuvchilar juda muloyim va yordamga tayyor. rahmat, barakalla!.",positive
+331,2026-09-28,Havas,Do'kon,Supermarket,3,Mahsulotlar sifati o’rtacha — lekin kechqurun kassada biroz navbat bo’ladi. uyga yaqin bo’lgani uchun kirib turaman.,neutral
+332,2026-09-28,Terra Pro,Do'kon,Kiyim-kechak,1,"Sotib olgan texnikam 2 kunda buzilib qoldi. kassada 25 daqiqa navbatda turdik, mijozlarga hurmat yo'q ekan.",negative
+333,2026-09-28,Baraka Market,Do'kon,Supermarket,3,"Mahsulotlar sifati o’rtacha. lekin kechqurun kassada biroz navbat bo’ladi. yomon ham emas, zo’r ham emas.",neutral
+334,2026-09-29,Makro,Do'kon,Supermarket,1,Mahsulot sifati umuman yaxshi emas. qaytarib berish xizmati juda yomon. pulga achinadi odam.,negative
+335,2026-09-29,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,2,"Meva-sabzavotlar ezilgan va sifatsiz. kassada 25 daqiqa navbatda turdik, pulga achinadi odam.",negative
+336,2026-09-29,Korzinka,Do'kon,Supermarket,5,"Meva-sabzavotlar sifati a'lo, sotuvchilar juda muloyim va yordamga tayyor.",positive
+337,2026-09-29,Texnomart,Do'kon,Elektronika,5,Non va pishiriqlar bo’limi juda zo’r. kassada navbat yo’q.,positive
+338,2026-09-29,Baraka Market,Do'kon,Supermarket,1,Meva-sabzavotlar ezilgan va sifatsiz. peshtaxtadagi narx bilan kassadagi narx mos kelmadi. tavsiya qilmayman.,negative
+339,2026-09-30,Chorsu Choyxonasi,Restoran,Milliy taomlar,2,"Taom sifati juda yomon. xizmat ko'rsatish juda sekin va yomon, juda hafsalamiz pir bo'ldi.",negative
+340,2026-10-01,Evos,Restoran,Fast Food,5,"Lavash va burgerlari juda to‘yimli, xodimlar tabassum bilan kutib olishadi. hammaga tavsiya qilaman.",positive
+341,2026-10-01,Oqtepa Lavash,Restoran,Fast Food,5,"Lavash va burgerlari juda to‘yimli, ofitsiantlar juda xushmuomala va chaqqon, do‘stlar bilan borishga zo‘r joy.",positive
+342,2026-10-01,Korzinka,Do'kon,Supermarket,5,Kiyimlarning matosi sifatli va tikilishi chiroyli. onlayn buyurtma o’sha kuni yetib keldi.,positive
+343,2026-10-02,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,Porsiyasi me'yorida — lekin narxlari biroz balandroq. kundalik tushlik uchun normal.,neutral
+344,2026-10-02,Oqtepa Lavash,Restoran,Fast Food,2,"Taom sovuq va sho'r bo'lib keldi. xizmat ko'rsatish juda sekin va yomon, juda hafsalamiz pir bo'ldi.",negative
+345,2026-10-02,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,Kofe va shirinliklari a'lo darajada. xodimlar tabassum bilan kutib olishadi.,positive
+346,2026-10-03,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Meva-sabzavotlar sifati a'lo, bo'lib to'lash shartlari qulay, xariddan juda mamnunman.",positive
+347,2026-10-03,Havas,Do'kon,Supermarket,3,"Oddiy supermarket — biroq ba’zi narsalar sal qimmatroq, yomon ham emas, zo’r ham emas.",neutral
+348,2026-10-04,Tandir House,Restoran,Milliy taomlar,3,"Kofesi oddiyroq, lekin xodimlar soni kamroq ko'rindi. alohida ajralib turadigan jihati yo'q.",neutral
+349,2026-10-05,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,Ovqatlari umuman mazali emas — administrator qo‘pol muomala qildi. boshqa bu yerga kelmaymiz.,negative
+350,2026-10-05,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Menyuda tanlov yetarli. ammo avtoturargoh kichkina ekan.,neutral
+351,2026-10-06,Makro,Do'kon,Supermarket,2,"Sotib olgan texnikam 2 kunda buzilib qoldi, kassada 25 daqiqa navbatda turdik. narxlari haddan tashqari qimmat.",negative
+352,2026-10-06,Tandir House,Restoran,Milliy taomlar,3,"Menyuda tanlov yetarli — biroq dam olish kunlari joy topish qiyin, alohida ajralib turadigan jihati yo‘q.",neutral
+353,2026-10-07,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Ovqatlari yomon emas — ammo buyurtma sal kechikib keldi. shunchaki oddiy joy.,neutral
+354,2026-10-07,Beshqozon Osh Markazi,Restoran,Milliy taomlar,4,"Porsiyasi me’yorida, biroq dam olish kunlari joy topish qiyin. o’rtacha baho qo’ysa bo’ladi.",neutral
+355,2026-10-07,Terra Pro,Do'kon,Kiyim-kechak,3,Mahsulotlar sifati o'rtacha — faqat sotuvchilar biroz band ko'rindi. kundalik xaridlar uchun bo'ladi.,neutral
+356,2026-10-07,Evos,Restoran,Fast Food,3,Kofesi oddiyroq. ammo avtoturargoh kichkina ekan. alohida ajralib turadigan jihati yo‘q.,neutral
+357,2026-10-08,Makro,Do'kon,Supermarket,4,"Assortimenti juda keng. narxlar hamyonbop va chegirmalar ko’p, rahmat, barakalla!.",positive
+358,2026-10-08,Terra Pro,Do'kon,Kiyim-kechak,5,Mahsulotlar har doim yangi va sarxil. kassada navbat yo’q.,positive
+359,2026-10-08,Terra Pro,Do'kon,Kiyim-kechak,1,Mahsulot sifati umuman yaxshi emas. do'kon ichi tartibsiz va yoqimsiz hid bor. pulga achinadi odam.,negative
+360,2026-10-09,Tandir House,Restoran,Milliy taomlar,1,"Go‘shti yaxshi pishmagan ekan, yetkazib berish bir yarim soatga kechikdi. narxiga umuman arzimaydi.",negative
+361,2026-10-09,Oqtepa Lavash,Restoran,Fast Food,5,"Lavash va burgerlari juda to‘yimli, xizmat ko‘rsatish darajasi yuqori.",positive
+362,2026-10-09,Tandir House,Restoran,Milliy taomlar,4,"Porsiyasi me’yorida, ammo buyurtma sal kechikib keldi. o’rtacha baho qo’ysa bo’ladi.",neutral
+363,2026-10-09,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,"Go’shti yaxshi pishmagan ekan, yetkazib berish bir yarim soatga kechikdi, asabimiz buzildi.",negative
+364,2026-10-09,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,"Osh va shashliklari og'izda eriydi, xizmat ko'rsatish darajasi yuqori. albatta yana kelamiz.",positive
+365,2026-10-09,Mediapark,Do'kon,Elektronika,4,"Texnika mahsulotlariga rasmiy kafolat berishdi. narxlar hamyonbop va chegirmalar ko‘p, sifatiga gap yo‘q.",positive
+366,2026-10-10,Tandir House,Restoran,Milliy taomlar,1,Kofesi suvdek bemaza. stollar kir va idishlar yaxshi yuvilmagan. juda hafsalamiz pir bo’ldi.,negative
+367,2026-10-10,Oqtepa Lavash,Restoran,Fast Food,5,Kaboblari yumshoq va sersuv — ofitsiantlar juda xushmuomala va chaqqon. do’stlar bilan borishga zo’r joy.,positive
+368,2026-10-10,Terra Pro,Do'kon,Kiyim-kechak,3,"Kiyimlar ko'rinishi yaxshi, biroq ba'zi narsalar sal qimmatroq. kundalik xaridlar uchun bo'ladi.",neutral
+369,2026-10-10,Evos,Restoran,Fast Food,5,"Lavash va burgerlari juda to’yimli — xizmat ko’rsatish darajasi yuqori, albatta yana kelamiz.",positive
+370,2026-10-10,Tandir House,Restoran,Milliy taomlar,4,Kofe va shirinliklari a’lo darajada — xizmat ko’rsatish darajasi yuqori. do’stlar bilan borishga zo’r joy.,positive
+371,2026-10-10,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Taomlar ta‘mi o‘rtacha, ammo buyurtma sal kechikib keldi.",neutral
+372,2026-10-11,Safia Qandolatchilik,Restoran,Kafe & Qandolat,4,"Kofe va shirinliklari a’lo darajada, xizmat ko’rsatish darajasi yuqori, albatta yana kelamiz.",positive
+373,2026-10-11,Makro,Do'kon,Supermarket,3,"Oddiy supermarket — lekin yetkazib berish vaqti aniq emas, kundalik xaridlar uchun bo‘ladi.",neutral
+374,2026-10-11,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Meva-sabzavotlar sifati a‘lo. bo‘lib to‘lash shartlari qulay, doim shu do‘kondan xarid qilaman.",positive
+375,2026-10-11,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,"Taomlari issiq va xushbo‘y, xizmat ko‘rsatish darajasi yuqori.",positive
+376,2026-10-11,Evos,Restoran,Fast Food,3,Lavashi yaxshi chiqqan. ammo avtoturargoh kichkina ekan. shunchaki oddiy joy.,neutral
+377,2026-10-12,Mediapark,Do'kon,Elektronika,3,"Do'kon assortimenti yomon emas. lekin kechqurun kassada biroz navbat bo'ladi. yomon ham emas, zo'r ham emas.",neutral
+378,2026-10-12,Texnomart,Do'kon,Elektronika,4,Non va pishiriqlar bo’limi juda zo’r. bo’lib to’lash shartlari qulay.,positive
+379,2026-10-12,Havas,Do'kon,Supermarket,2,Kiyim bir yuvishda rangi chiqib ketdi — sotuvchi mijoz bilan qo'pol gaplashdi. pulga achinadi odam.,negative
+380,2026-10-13,Baraka Market,Do'kon,Supermarket,3,"Mahsulotlar sifati o‘rtacha, faqat sotuvchilar biroz band ko‘rindi.",neutral
+381,2026-10-13,Tandir House,Restoran,Milliy taomlar,1,"Taom sifati juda yomon, yetkazib berish bir yarim soatga kechikdi, boshqa bu yerga kelmaymiz.",negative
+382,2026-10-13,Oqtepa Lavash,Restoran,Fast Food,1,"Taom sifati juda yomon. ofitsiantni 25 daqiqa kutdik, juda hafsalamiz pir bo'ldi.",negative
+383,2026-10-13,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,"Meva-sabzavotlar ezilgan va sifatsiz — do'kon ichi tartibsiz va yoqimsiz hid bor, boshqa bu do'konga kirmayman.",negative
+384,2026-10-13,Evos,Restoran,Fast Food,1,"Kofesi suvdek bemaza, hisobda ortiqcha summa qo’shib yozishibdi, narxiga umuman arzimaydi.",negative
+385,2026-10-14,Havas,Do'kon,Supermarket,3,"Mahsulotlar sifati o’rtacha — lekin yetkazib berish vaqti aniq emas, o’rtacha xizmat.",neutral
+386,2026-10-14,Terra Pro,Do'kon,Kiyim-kechak,1,"Mahsulot sifati umuman yaxshi emas — qaytarib berish xizmati juda yomon, boshqa bu do’konga kirmayman.",negative
+387,2026-10-14,Safia Qandolatchilik,Restoran,Kafe & Qandolat,4,Taomlar ta'mi o'rtacha. ammo buyurtma sal kechikib keldi. shunchaki oddiy joy.,neutral
+388,2026-10-14,Baraka Market,Do'kon,Supermarket,3,"Narxlar bozor bilan deyarli bir xil, lekin yetkazib berish vaqti aniq emas, o‘rtacha xizmat.",neutral
+389,2026-10-15,Oqtepa Lavash,Restoran,Fast Food,5,"Lavash va burgerlari juda to‘yimli, xodimlar tabassum bilan kutib olishadi. oilaviy tushlik qilish uchun ajoyib joy.",positive
+390,2026-10-15,Havas,Do'kon,Supermarket,5,Non va pishiriqlar bo‘limi juda zo‘r — do‘kon ichi keng va tartibli. hammaga tavsiya qilaman.,positive
+391,2026-10-16,Mediapark,Do'kon,Elektronika,4,"Do’kon assortimenti yomon emas, ammo mening o’lchamim tugab qolgan ekan.",neutral
+392,2026-10-16,Terra Pro,Do'kon,Kiyim-kechak,3,"Kiyimlar ko'rinishi yaxshi — lekin yetkazib berish vaqti aniq emas, uyga yaqin bo'lgani uchun kirib turaman.",neutral
+393,2026-10-16,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Meva-sabzavotlar sifati a’lo, sotuvchilar juda muloyim va yordamga tayyor.",positive
+394,2026-10-16,Havas,Do'kon,Supermarket,3,"Oddiy supermarket, lekin kechqurun kassada biroz navbat bo’ladi, o’rtacha xizmat.",neutral
+395,2026-10-18,Oqtepa Lavash,Restoran,Fast Food,1,Kofesi suvdek bemaza. stollar kir va idishlar yaxshi yuvilmagan. boshqa bu yerga kelmaymiz.,negative
+396,2026-10-18,Oqtepa Lavash,Restoran,Fast Food,3,"Porsiyasi me'yorida, biroq dam olish kunlari joy topish qiyin, alohida ajralib turadigan jihati yo'q.",neutral
+397,2026-10-18,Texnomart,Do'kon,Elektronika,1,Kiyim bir yuvishda rangi chiqib ketdi. sotuvchi mijoz bilan qo'pol gaplashdi.,negative
+398,2026-10-18,Havas,Do'kon,Supermarket,1,"Mahsulot sifati umuman yaxshi emas. qaytarib berish xizmati juda yomon, boshqa bu do'konga kirmayman.",negative
+399,2026-10-19,Tandir House,Restoran,Milliy taomlar,3,"Kofesi oddiyroq. lekin xodimlar soni kamroq ko‘rindi, umuman olganda bo‘ladi.",neutral
+400,2026-10-19,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,4,"Mahsulotlar sifati o'rtacha. ammo mening o'lchamim tugab qolgan ekan, o'rtacha xizmat.",neutral
+401,2026-10-20,Evos,Restoran,Fast Food,5,"Kaboblari yumshoq va sersuv, xodimlar tabassum bilan kutib olishadi.",positive
+402,2026-10-20,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,2,"Sotib olgan texnikam 2 kunda buzilib qoldi, qaytarib berish xizmati juda yomon.",negative
+403,2026-10-20,Oqtepa Lavash,Restoran,Fast Food,5,Kaboblari yumshoq va sersuv. ofitsiantlar juda xushmuomala va chaqqon.,positive
+404,2026-10-20,Evos,Restoran,Fast Food,1,"Ovqatlari umuman mazali emas, yetkazib berish bir yarim soatga kechikdi, boshqa bu yerga kelmaymiz.",negative
+405,2026-10-20,Havas,Do'kon,Supermarket,3,"Mahsulotlar sifati o'rtacha, lekin yetkazib berish vaqti aniq emas.",neutral
+406,2026-10-21,Baraka Market,Do'kon,Supermarket,4,"Kiyimlarning matosi sifatli va tikilishi chiroyli, bo‘lib to‘lash shartlari qulay.",positive
+407,2026-10-21,Chorsu Choyxonasi,Restoran,Milliy taomlar,4,"Lavashi yaxshi chiqqan, biroq dam olish kunlari joy topish qiyin.",neutral
+408,2026-10-21,Makro,Do'kon,Supermarket,3,Do'kon assortimenti yomon emas — lekin kechqurun kassada biroz navbat bo'ladi. uyga yaqin bo'lgani uchun kirib turaman.,neutral
+409,2026-10-21,Oqtepa Lavash,Restoran,Fast Food,4,Kofe va shirinliklari a'lo darajada. xodimlar tabassum bilan kutib olishadi. hammaga tavsiya qilaman.,positive
+410,2026-10-22,Makro,Do'kon,Supermarket,2,Sotib olgan texnikam 2 kunda buzilib qoldi — do‘kon ichi tartibsiz va yoqimsiz hid bor. narxlari haddan tashqari qimmat.,negative
+411,2026-10-22,Mediapark,Do'kon,Elektronika,5,Non va pishiriqlar bo‘limi juda zo‘r. narxlar hamyonbop va chegirmalar ko‘p. hammaga tavsiya qilaman.,positive
+412,2026-10-23,Texnomart,Do'kon,Elektronika,3,Kiyimlar ko‘rinishi yaxshi — faqat sotuvchilar biroz band ko‘rindi. uyga yaqin bo‘lgani uchun kirib turaman.,neutral
+413,2026-10-23,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,Taomlari issiq va xushbo’y — buyurtmamiz 10 daqiqada tayyor bo’ldi. hammaga tavsiya qilaman.,positive
+414,2026-10-23,Havas,Do'kon,Supermarket,3,"Mahsulotlar sifati o‘rtacha, lekin yetkazib berish vaqti aniq emas, kundalik xaridlar uchun bo‘ladi.",neutral
+415,2026-10-24,Baraka Market,Do'kon,Supermarket,4,Mahsulotlar sifati o‘rtacha. lekin kechqurun kassada biroz navbat bo‘ladi.,neutral
+416,2026-10-24,Makro,Do'kon,Supermarket,1,"Sotib olgan texnikam 2 kunda buzilib qoldi, qaytarib berish xizmati juda yomon. narxlari haddan tashqari qimmat.",negative
+417,2026-10-25,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,"Sotib olgan texnikam 2 kunda buzilib qoldi — kassada 25 daqiqa navbatda turdik, pulga achinadi odam.",negative
+418,2026-10-25,Beshqozon Osh Markazi,Restoran,Milliy taomlar,4,"Ovqatlari yomon emas. lekin xodimlar soni kamroq ko’rindi, shunchaki oddiy joy.",neutral
+419,2026-10-25,Mediapark,Do'kon,Elektronika,1,Meva-sabzavotlar ezilgan va sifatsiz. do'kon ichi tartibsiz va yoqimsiz hid bor.,negative
+420,2026-10-25,Baraka Market,Do'kon,Supermarket,2,Sotib olgan texnikam 2 kunda buzilib qoldi — sotuvchi mijoz bilan qo’pol gaplashdi. tavsiya qilmayman.,negative
+421,2026-10-25,Chorsu Choyxonasi,Restoran,Milliy taomlar,3,"Lavashi yaxshi chiqqan, biroq dam olish kunlari joy topish qiyin. umuman olganda bo’ladi.",neutral
+422,2026-10-26,Beshqozon Osh Markazi,Restoran,Milliy taomlar,1,Ovqatlari umuman mazali emas. yetkazib berish bir yarim soatga kechikdi.,negative
+423,2026-10-26,Baraka Market,Do'kon,Supermarket,4,"Meva-sabzavotlar sifati a'lo, kassada navbat yo'q. hammaga tavsiya qilaman.",positive
+424,2026-10-26,Tandir House,Restoran,Milliy taomlar,2,"Taom sovuq va sho’r bo’lib keldi, hisobda ortiqcha summa qo’shib yozishibdi.",negative
+425,2026-10-26,Korzinka,Do'kon,Supermarket,3,"Do‘kon assortimenti yomon emas. lekin yetkazib berish vaqti aniq emas, yomon ham emas, zo‘r ham emas.",neutral
+426,2026-10-26,Mediapark,Do'kon,Elektronika,1,"Muddati o’tgan mahsulotni sotishayotgan ekan. peshtaxtadagi narx bilan kassadagi narx mos kelmadi, pulga achinadi odam.",negative
+427,2026-10-27,Texnomart,Do'kon,Elektronika,1,"Muddati o'tgan mahsulotni sotishayotgan ekan — peshtaxtadagi narx bilan kassadagi narx mos kelmadi, boshqa bu do'konga kirmayman.",negative
+428,2026-10-27,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,Go'shti yaxshi pishmagan ekan. ofitsiantni 25 daqiqa kutdik. asabimiz buzildi.,negative
+429,2026-10-28,Texnomart,Do'kon,Elektronika,3,Mahsulotlar sifati o'rtacha. ammo mening o'lchamim tugab qolgan ekan.,neutral
+430,2026-10-28,Oqtepa Lavash,Restoran,Fast Food,1,"Kofesi suvdek bemaza, ofitsiantni 25 daqiqa kutdik. asabimiz buzildi.",negative
+431,2026-10-28,Tandir House,Restoran,Milliy taomlar,1,Kofesi suvdek bemaza. hisobda ortiqcha summa qo‘shib yozishibdi.,negative
+432,2026-10-28,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,"Taomlari issiq va xushbo‘y — buyurtmamiz 10 daqiqada tayyor bo‘ldi, narxlari hamyonbop.",positive
+433,2026-10-29,Korzinka,Do'kon,Supermarket,1,Meva-sabzavotlar ezilgan va sifatsiz — kassada 25 daqiqa navbatda turdik. narxlari haddan tashqari qimmat.,negative
+434,2026-10-29,Bon! Kafe,Restoran,Kafe & Qandolat,5,"Taomlari issiq va xushbo‘y, yetkazib berish juda tez ishladi. oilaviy tushlik qilish uchun ajoyib joy.",positive
+435,2026-10-29,Mediapark,Do'kon,Elektronika,1,Kiyim bir yuvishda rangi chiqib ketdi. sotuvchi mijoz bilan qo’pol gaplashdi. narxlari haddan tashqari qimmat.,negative
+436,2026-10-30,Makro,Do'kon,Supermarket,1,"Muddati o‘tgan mahsulotni sotishayotgan ekan, peshtaxtadagi narx bilan kassadagi narx mos kelmadi. boshqa bu do‘konga kirmayman.",negative
+437,2026-10-31,Korzinka,Do'kon,Supermarket,1,"Sotib olgan texnikam 2 kunda buzilib qoldi. qaytarib berish xizmati juda yomon, mijozlarga hurmat yo’q ekan.",negative
+438,2026-10-31,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Meva-sabzavotlar sifati a‘lo, kassada navbat yo‘q. sifatiga gap yo‘q.",positive
+439,2026-10-31,Mediapark,Do'kon,Elektronika,4,"Oddiy supermarket, faqat sotuvchilar biroz band ko‘rindi. kundalik xaridlar uchun bo‘ladi.",neutral
+440,2026-10-31,Makro,Do'kon,Supermarket,5,"Kiyimlarning matosi sifatli va tikilishi chiroyli, sotuvchilar juda muloyim va yordamga tayyor.",positive
+441,2026-10-31,Tandir House,Restoran,Milliy taomlar,2,"Oshning guruchi ezilib ketgan. stollar kir va idishlar yaxshi yuvilmagan, asabimiz buzildi.",negative
+442,2026-10-31,Tandir House,Restoran,Milliy taomlar,5,"Ovqatlari juda mazali — stollar har doim toza va ozoda, narxlari hamyonbop.",positive
+443,2026-10-31,Terra Pro,Do'kon,Kiyim-kechak,2,Meva-sabzavotlar ezilgan va sifatsiz. do‘kon ichi tartibsiz va yoqimsiz hid bor.,negative
+444,2026-11-01,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,Mahsulot sifati umuman yaxshi emas. peshtaxtadagi narx bilan kassadagi narx mos kelmadi.,negative
+445,2026-11-01,Oqtepa Lavash,Restoran,Fast Food,1,"Go’shti yaxshi pishmagan ekan — hisobda ortiqcha summa qo’shib yozishibdi, boshqa bu yerga kelmaymiz.",negative
+446,2026-11-01,Safia Qandolatchilik,Restoran,Kafe & Qandolat,1,"Ovqatlari umuman mazali emas, stollar kir va idishlar yaxshi yuvilmagan.",negative
+447,2026-11-01,Makro,Do'kon,Supermarket,5,Texnika mahsulotlariga rasmiy kafolat berishdi. narxlar hamyonbop va chegirmalar ko‘p.,positive
+448,2026-11-01,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,3,"Lavashi yaxshi chiqqan, lekin xodimlar soni kamroq ko‘rindi.",neutral
+449,2026-11-01,Tandir House,Restoran,Milliy taomlar,4,"Manti va somsalari uy taomidek mazali, buyurtmamiz 10 daqiqada tayyor bo'ldi. oilaviy tushlik qilish uchun ajoyib joy.",positive
+450,2026-11-02,Bon! Kafe,Restoran,Kafe & Qandolat,2,"Oshning guruchi ezilib ketgan, hisobda ortiqcha summa qo‘shib yozishibdi. boshqa bu yerga kelmaymiz.",negative
+451,2026-11-02,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,"Kofesi suvdek bemaza — administrator qo’pol muomala qildi, asabimiz buzildi.",negative
+452,2026-11-03,Texnomart,Do'kon,Elektronika,1,Meva-sabzavotlar ezilgan va sifatsiz. sotuvchi mijoz bilan qo’pol gaplashdi. boshqa bu do’konga kirmayman.,negative
+453,2026-11-03,Terra Pro,Do'kon,Kiyim-kechak,4,"Oddiy supermarket — ammo mening o'lchamim tugab qolgan ekan, yomon ham emas, zo'r ham emas.",neutral
+454,2026-11-03,Terra Pro,Do'kon,Kiyim-kechak,3,"Oddiy supermarket, biroq ba‘zi narsalar sal qimmatroq.",neutral
+455,2026-11-03,Mediapark,Do'kon,Elektronika,2,"Sotib olgan texnikam 2 kunda buzilib qoldi — do'kon ichi tartibsiz va yoqimsiz hid bor, narxlari haddan tashqari qimmat.",negative
+456,2026-11-03,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,"Lavash va burgerlari juda to’yimli, yetkazib berish juda tez ishladi, narxlari hamyonbop.",positive
+457,2026-11-04,Havas,Do'kon,Supermarket,4,"Do’kon assortimenti yomon emas. ammo mening o’lchamim tugab qolgan ekan. yomon ham emas, zo’r ham emas.",neutral
+458,2026-11-04,Chorsu Choyxonasi,Restoran,Milliy taomlar,3,"Menyuda tanlov yetarli. lekin narxlari biroz balandroq, alohida ajralib turadigan jihati yo'q.",neutral
+459,2026-11-04,Tandir House,Restoran,Milliy taomlar,2,Oshning guruchi ezilib ketgan. hisobda ortiqcha summa qo’shib yozishibdi.,negative
+460,2026-11-04,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,2,Sotib olgan texnikam 2 kunda buzilib qoldi — peshtaxtadagi narx bilan kassadagi narx mos kelmadi. pulga achinadi odam.,negative
+461,2026-11-05,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,"Narxlar bozor bilan deyarli bir xil, biroq ba‘zi narsalar sal qimmatroq, kundalik xaridlar uchun bo‘ladi.",neutral
+462,2026-11-05,Baraka Market,Do'kon,Supermarket,3,"Do‘kon assortimenti yomon emas, ammo mening o‘lchamim tugab qolgan ekan, uyga yaqin bo‘lgani uchun kirib turaman.",neutral
+463,2026-11-06,Evos,Restoran,Fast Food,1,Ovqatlari umuman mazali emas. hisobda ortiqcha summa qo’shib yozishibdi.,negative
+464,2026-11-06,Makro,Do'kon,Supermarket,4,Meva-sabzavotlar sifati a‘lo. do‘kon ichi keng va tartibli.,positive
+465,2026-11-06,Oqtepa Lavash,Restoran,Fast Food,4,Ovqatlari juda mazali. buyurtmamiz 10 daqiqada tayyor bo'ldi. interyeri shinam va yorug'.,positive
+466,2026-11-06,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,Lavashi yaxshi chiqqan. faqat musiqa biroz baland qo‘yilgan.,neutral
+467,2026-11-06,Havas,Do'kon,Supermarket,3,"Narxlar bozor bilan deyarli bir xil, ammo mening o'lchamim tugab qolgan ekan, yomon ham emas, zo'r ham emas.",neutral
+468,2026-11-06,Chorsu Choyxonasi,Restoran,Milliy taomlar,3,"Lavashi yaxshi chiqqan, lekin narxlari biroz balandroq. o’rtacha baho qo’ysa bo’ladi.",neutral
+469,2026-11-06,Texnomart,Do'kon,Elektronika,1,"Meva-sabzavotlar ezilgan va sifatsiz, kassada 25 daqiqa navbatda turdik.",negative
+470,2026-11-07,Havas,Do'kon,Supermarket,1,Sotib olgan texnikam 2 kunda buzilib qoldi. peshtaxtadagi narx bilan kassadagi narx mos kelmadi. pulga achinadi odam.,negative
+471,2026-11-07,Baraka Market,Do'kon,Supermarket,5,"Meva-sabzavotlar sifati a'lo. do'kon ichi keng va tartibli. rahmat, barakalla!.",positive
+472,2026-11-07,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,4,Lavash va burgerlari juda to’yimli. yetkazib berish juda tez ishladi. interyeri shinam va yorug’.,positive
+473,2026-11-08,Mediapark,Do'kon,Elektronika,3,"Kiyimlar ko’rinishi yaxshi, lekin kechqurun kassada biroz navbat bo’ladi. o’rtacha xizmat.",neutral
+474,2026-11-08,Evos,Restoran,Fast Food,5,"Lavash va burgerlari juda to’yimli. ofitsiantlar juda xushmuomala va chaqqon, interyeri shinam va yorug’.",positive
+475,2026-11-09,Evos,Restoran,Fast Food,2,Kofesi suvdek bemaza. administrator qo'pol muomala qildi. narxiga umuman arzimaydi.,negative
+476,2026-11-09,Tandir House,Restoran,Milliy taomlar,1,"Taom sovuq va sho‘r bo‘lib keldi. administrator qo‘pol muomala qildi, tavsiya qilmayman.",negative
+477,2026-11-09,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,"Go’shti yaxshi pishmagan ekan, hisobda ortiqcha summa qo’shib yozishibdi.",negative
+478,2026-11-09,Makro,Do'kon,Supermarket,3,"Kiyimlar ko’rinishi yaxshi — biroq ba’zi narsalar sal qimmatroq, uyga yaqin bo’lgani uchun kirib turaman.",neutral
+479,2026-11-09,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,"Menyuda tanlov yetarli, biroq dam olish kunlari joy topish qiyin.",neutral
+480,2026-11-09,Baraka Market,Do'kon,Supermarket,3,"Narxlar bozor bilan deyarli bir xil — lekin yetkazib berish vaqti aniq emas, o‘rtacha xizmat.",neutral
+481,2026-11-09,Mediapark,Do'kon,Elektronika,4,Mahsulotlar sifati o‘rtacha. biroq ba‘zi narsalar sal qimmatroq. o‘rtacha xizmat.,neutral
+482,2026-11-10,Evos,Restoran,Fast Food,3,"Ovqatlari yomon emas — biroq dam olish kunlari joy topish qiyin, kundalik tushlik uchun normal.",neutral
+483,2026-11-10,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Mahsulotlar har doim yangi va sarxil, onlayn buyurtma o‘sha kuni yetib keldi.",positive
+484,2026-11-10,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Porsiyasi me’yorida. biroq dam olish kunlari joy topish qiyin.,neutral
+485,2026-11-10,Evos,Restoran,Fast Food,4,"Taomlar ta‘mi o‘rtacha, lekin narxlari biroz balandroq, umuman olganda bo‘ladi.",neutral
+486,2026-11-10,Tandir House,Restoran,Milliy taomlar,5,Kofe va shirinliklari a'lo darajada. stollar har doim toza va ozoda.,positive
+487,2026-11-10,Texnomart,Do'kon,Elektronika,4,"Mahsulotlar har doim yangi va sarxil, do'kon ichi keng va tartibli.",positive
+488,2026-11-10,Terra Pro,Do'kon,Kiyim-kechak,3,"Narxlar bozor bilan deyarli bir xil, lekin kechqurun kassada biroz navbat bo'ladi. o'rtacha xizmat.",neutral
+489,2026-11-11,Terra Pro,Do'kon,Kiyim-kechak,5,"Mahsulotlar har doim yangi va sarxil. narxlar hamyonbop va chegirmalar ko‘p, sifatiga gap yo‘q.",positive
+490,2026-11-11,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,"Do’kon assortimenti yomon emas, lekin kechqurun kassada biroz navbat bo’ladi.",neutral
+491,2026-11-11,Havas,Do'kon,Supermarket,1,Sotib olgan texnikam 2 kunda buzilib qoldi. do'kon ichi tartibsiz va yoqimsiz hid bor.,negative
+492,2026-11-12,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,Kofesi suvdek bemaza. ofitsiantni 25 daqiqa kutdik. narxiga umuman arzimaydi.,negative
+493,2026-11-13,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,Kofe va shirinliklari a‘lo darajada. yetkazib berish juda tez ishladi.,positive
+494,2026-11-14,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,3,Ovqatlari yomon emas. ammo buyurtma sal kechikib keldi. alohida ajralib turadigan jihati yo’q.,neutral
+495,2026-11-14,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,"Osh va shashliklari og‘izda eriydi — buyurtmamiz 10 daqiqada tayyor bo‘ldi, narxlari hamyonbop.",positive
+496,2026-11-14,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,3,Oddiy supermarket. faqat sotuvchilar biroz band ko‘rindi.,neutral
+497,2026-11-15,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,"Kofe va shirinliklari a’lo darajada, buyurtmamiz 10 daqiqada tayyor bo’ldi. oilaviy tushlik qilish uchun ajoyib joy.",positive
+498,2026-11-15,Mediapark,Do'kon,Elektronika,3,"Do‘kon assortimenti yomon emas, biroq ba‘zi narsalar sal qimmatroq.",neutral
+499,2026-11-15,Oqtepa Lavash,Restoran,Fast Food,3,"Ovqatlari yomon emas — ammo avtoturargoh kichkina ekan, alohida ajralib turadigan jihati yo'q.",neutral
+500,2026-11-15,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,4,"Menyuda tanlov yetarli — lekin xodimlar soni kamroq ko‘rindi, alohida ajralib turadigan jihati yo‘q.",neutral
+501,2026-11-15,Evos,Restoran,Fast Food,4,Menyuda tanlov yetarli — lekin narxlari biroz balandroq. umuman olganda bo‘ladi.,neutral
+502,2026-11-16,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,"Meva-sabzavotlar sifati a’lo — do’kon ichi keng va tartibli. rahmat, barakalla!.",positive
+503,2026-11-17,Chorsu Choyxonasi,Restoran,Milliy taomlar,1,"Go'shti yaxshi pishmagan ekan, xizmat ko'rsatish juda sekin va yomon.",negative
+504,2026-11-17,Texnomart,Do'kon,Elektronika,1,"Sotib olgan texnikam 2 kunda buzilib qoldi. kassada 25 daqiqa navbatda turdik, tavsiya qilmayman.",negative
+505,2026-11-17,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,"Ovqatlari yomon emas, biroq dam olish kunlari joy topish qiyin.",neutral
+506,2026-11-17,Mediapark,Do'kon,Elektronika,5,"Non va pishiriqlar bo’limi juda zo’r — kassada navbat yo’q, rahmat, barakalla!.",positive
+507,2026-11-17,Beshqozon Osh Markazi,Restoran,Milliy taomlar,1,Oshning guruchi ezilib ketgan. administrator qo'pol muomala qildi.,negative
+508,2026-11-17,Terra Pro,Do'kon,Kiyim-kechak,5,Mahsulotlar har doim yangi va sarxil — sotuvchilar juda muloyim va yordamga tayyor. doim shu do'kondan xarid qilaman.,positive
+509,2026-11-18,Bon! Kafe,Restoran,Kafe & Qandolat,3,"Porsiyasi me’yorida, ammo avtoturargoh kichkina ekan.",neutral
+510,2026-11-18,Oqtepa Lavash,Restoran,Fast Food,3,"Lavashi yaxshi chiqqan. ammo avtoturargoh kichkina ekan, umuman olganda bo‘ladi.",neutral
+511,2026-11-20,Tandir House,Restoran,Milliy taomlar,3,"Lavashi yaxshi chiqqan, lekin xodimlar soni kamroq ko’rindi. umuman olganda bo’ladi.",neutral
+512,2026-11-20,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,"Taomlar ta’mi o’rtacha — ammo avtoturargoh kichkina ekan, alohida ajralib turadigan jihati yo’q.",neutral
+513,2026-11-20,Tandir House,Restoran,Milliy taomlar,5,Kaboblari yumshoq va sersuv. buyurtmamiz 10 daqiqada tayyor bo’ldi.,positive
+514,2026-11-20,Mediapark,Do'kon,Elektronika,5,Meva-sabzavotlar sifati a’lo. kassada navbat yo’q.,positive
+515,2026-11-20,Makro,Do'kon,Supermarket,5,"Non va pishiriqlar bo'limi juda zo'r. onlayn buyurtma o'sha kuni yetib keldi, rahmat, barakalla!.",positive
+516,2026-11-20,Korzinka,Do'kon,Supermarket,3,"Narxlar bozor bilan deyarli bir xil, lekin kechqurun kassada biroz navbat bo’ladi.",neutral
+517,2026-11-21,Texnomart,Do'kon,Elektronika,5,"Mahsulotlar har doim yangi va sarxil. kassada navbat yo’q, hammaga tavsiya qilaman.",positive
+518,2026-11-21,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Osh va shashliklari og‘izda eriydi — ofitsiantlar juda xushmuomala va chaqqon, albatta yana kelamiz.",positive
+519,2026-11-21,Baraka Market,Do'kon,Supermarket,3,Narxlar bozor bilan deyarli bir xil. lekin kechqurun kassada biroz navbat bo‘ladi. kundalik xaridlar uchun bo‘ladi.,neutral
+520,2026-11-21,Tandir House,Restoran,Milliy taomlar,3,Menyuda tanlov yetarli — lekin xodimlar soni kamroq ko’rindi. kundalik tushlik uchun normal.,neutral
+521,2026-11-22,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,1,"Mahsulot sifati umuman yaxshi emas, qaytarib berish xizmati juda yomon.",negative
+522,2026-11-22,Evos,Restoran,Fast Food,2,"Taom sifati juda yomon. xizmat ko‘rsatish juda sekin va yomon, asabimiz buzildi.",negative
+523,2026-11-22,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,2,Go‘shti yaxshi pishmagan ekan. stollar kir va idishlar yaxshi yuvilmagan.,negative
+524,2026-11-23,Korzinka,Do'kon,Supermarket,1,Sotib olgan texnikam 2 kunda buzilib qoldi. peshtaxtadagi narx bilan kassadagi narx mos kelmadi.,negative
+525,2026-11-24,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,3,"Kofesi oddiyroq, lekin xodimlar soni kamroq ko‘rindi, kundalik tushlik uchun normal.",neutral
+526,2026-11-24,Texnomart,Do'kon,Elektronika,3,"Narxlar bozor bilan deyarli bir xil, lekin yetkazib berish vaqti aniq emas. uyga yaqin bo‘lgani uchun kirib turaman.",neutral
+527,2026-11-24,Evos,Restoran,Fast Food,3,Menyuda tanlov yetarli. ammo buyurtma sal kechikib keldi.,neutral
+528,2026-11-24,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,2,"Meva-sabzavotlar ezilgan va sifatsiz, do‘kon ichi tartibsiz va yoqimsiz hid bor. tavsiya qilmayman.",negative
+529,2026-11-25,Havas,Do'kon,Supermarket,3,"Narxlar bozor bilan deyarli bir xil, lekin kechqurun kassada biroz navbat bo‘ladi.",neutral
+530,2026-11-25,Terra Pro,Do'kon,Kiyim-kechak,1,"Mahsulot sifati umuman yaxshi emas, peshtaxtadagi narx bilan kassadagi narx mos kelmadi.",negative
+531,2026-11-25,Beshqozon Osh Markazi,Restoran,Milliy taomlar,3,"Ovqatlari yomon emas, ammo buyurtma sal kechikib keldi.",neutral
+532,2026-11-25,Tandir House,Restoran,Milliy taomlar,2,Go'shti yaxshi pishmagan ekan. xizmat ko'rsatish juda sekin va yomon.,negative
+533,2026-11-26,Terra Pro,Do'kon,Kiyim-kechak,3,"Mahsulotlar sifati o'rtacha — ammo mening o'lchamim tugab qolgan ekan, uyga yaqin bo'lgani uchun kirib turaman.",neutral
+534,2026-11-26,Havas,Do'kon,Supermarket,3,Narxlar bozor bilan deyarli bir xil — ammo mening o’lchamim tugab qolgan ekan. o’rtacha xizmat.,neutral
+535,2026-11-26,Baraka Market,Do'kon,Supermarket,4,Kiyimlarning matosi sifatli va tikilishi chiroyli — narxlar hamyonbop va chegirmalar ko’p. hammaga tavsiya qilaman.,positive
+536,2026-11-27,Beshqozon Osh Markazi,Restoran,Milliy taomlar,1,"Go‘shti yaxshi pishmagan ekan — yetkazib berish bir yarim soatga kechikdi, boshqa bu yerga kelmaymiz.",negative
+537,2026-11-27,Texnomart,Do'kon,Elektronika,3,Narxlar bozor bilan deyarli bir xil — lekin yetkazib berish vaqti aniq emas. uyga yaqin bo’lgani uchun kirib turaman.,neutral
+538,2026-11-27,Terra Pro,Do'kon,Kiyim-kechak,3,"Oddiy supermarket, lekin yetkazib berish vaqti aniq emas.",neutral
+539,2026-11-27,Mediapark,Do'kon,Elektronika,4,Oddiy supermarket. lekin kechqurun kassada biroz navbat bo‘ladi. o‘rtacha xizmat.,neutral
+540,2026-11-28,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,4,"Kofesi oddiyroq. biroq dam olish kunlari joy topish qiyin, umuman olganda bo’ladi.",neutral
+541,2026-11-28,Oqtepa Lavash,Restoran,Fast Food,5,Kaboblari yumshoq va sersuv — yetkazib berish juda tez ishladi. interyeri shinam va yorug’.,positive
+542,2026-11-28,Makro,Do'kon,Supermarket,1,"Meva-sabzavotlar ezilgan va sifatsiz — kassada 25 daqiqa navbatda turdik, mijozlarga hurmat yo‘q ekan.",negative
+543,2026-11-28,Korzinka,Do'kon,Supermarket,4,"Kiyimlarning matosi sifatli va tikilishi chiroyli, sotuvchilar juda muloyim va yordamga tayyor. doim shu do’kondan xarid qilaman.",positive
+544,2026-11-28,Beshqozon Osh Markazi,Restoran,Milliy taomlar,4,"Osh va shashliklari og'izda eriydi, yetkazib berish juda tez ishladi.",positive
+545,2026-11-28,Evos,Restoran,Fast Food,2,"Ovqatlari umuman mazali emas, administrator qo'pol muomala qildi.",negative
+546,2026-11-29,Safia Qandolatchilik,Restoran,Kafe & Qandolat,5,"Manti va somsalari uy taomidek mazali, xodimlar tabassum bilan kutib olishadi.",positive
+547,2026-11-29,Bon! Kafe,Restoran,Kafe & Qandolat,1,"Taom sifati juda yomon — hisobda ortiqcha summa qo’shib yozishibdi, boshqa bu yerga kelmaymiz.",negative
+548,2026-11-29,Terra Pro,Do'kon,Kiyim-kechak,3,"Narxlar bozor bilan deyarli bir xil. lekin yetkazib berish vaqti aniq emas, uyga yaqin bo‘lgani uchun kirib turaman.",neutral
+549,2026-11-29,Korzinka,Do'kon,Supermarket,3,Mahsulotlar sifati o’rtacha. faqat sotuvchilar biroz band ko’rindi. uyga yaqin bo’lgani uchun kirib turaman.,neutral
+550,2026-11-29,Korzinka,Do'kon,Supermarket,3,"Kiyimlar ko’rinishi yaxshi, biroq ba’zi narsalar sal qimmatroq.",neutral
+551,2026-11-29,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Manti va somsalari uy taomidek mazali — stollar har doim toza va ozoda, narxlari hamyonbop.",positive
+552,2026-11-30,Safia Qandolatchilik,Restoran,Kafe & Qandolat,4,Lavash va burgerlari juda to’yimli — buyurtmamiz 10 daqiqada tayyor bo’ldi. narxlari hamyonbop.,positive
+553,2026-11-30,Evos,Restoran,Fast Food,5,"Ovqatlari juda mazali. buyurtmamiz 10 daqiqada tayyor bo’ldi, narxlari hamyonbop.",positive
+554,2026-12-01,Evos,Restoran,Fast Food,5,Lavash va burgerlari juda to‘yimli — ofitsiantlar juda xushmuomala va chaqqon. hammaga tavsiya qilaman.,positive
+555,2026-12-01,Texnomart,Do'kon,Elektronika,4,Do'kon assortimenti yomon emas. faqat sotuvchilar biroz band ko'rindi. uyga yaqin bo'lgani uchun kirib turaman.,neutral
+556,2026-12-02,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,3,"Porsiyasi me’yorida, lekin xodimlar soni kamroq ko’rindi, umuman olganda bo’ladi.",neutral
+557,2026-12-02,Korzinka,Do'kon,Supermarket,1,"Kiyim bir yuvishda rangi chiqib ketdi — do'kon ichi tartibsiz va yoqimsiz hid bor, mijozlarga hurmat yo'q ekan.",negative
+558,2026-12-02,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,"Kaboblari yumshoq va sersuv, stollar har doim toza va ozoda, oilaviy tushlik qilish uchun ajoyib joy.",positive
+559,2026-12-02,Terra Pro,Do'kon,Kiyim-kechak,1,"Mahsulot sifati umuman yaxshi emas, sotuvchi mijoz bilan qo‘pol gaplashdi. tavsiya qilmayman.",negative
+560,2026-12-03,Korzinka,Do'kon,Supermarket,4,Assortimenti juda keng. sotuvchilar juda muloyim va yordamga tayyor.,positive
+561,2026-12-03,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Taomlari issiq va xushbo‘y, yetkazib berish juda tez ishladi, hammaga tavsiya qilaman.",positive
+562,2026-12-03,Texnomart,Do'kon,Elektronika,1,"Mahsulot sifati umuman yaxshi emas, kassada 25 daqiqa navbatda turdik. mijozlarga hurmat yo’q ekan.",negative
+563,2026-12-03,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,Taomlari issiq va xushbo‘y. ofitsiantlar juda xushmuomala va chaqqon.,positive
+564,2026-12-03,Beshqozon Osh Markazi,Restoran,Milliy taomlar,5,"Kofe va shirinliklari a'lo darajada, ofitsiantlar juda xushmuomala va chaqqon, oilaviy tushlik qilish uchun ajoyib joy.",positive
+565,2026-12-03,Bon! Kafe,Restoran,Kafe & Qandolat,2,Oshning guruchi ezilib ketgan. yetkazib berish bir yarim soatga kechikdi. boshqa bu yerga kelmaymiz.,negative
+566,2026-12-04,Makro,Do'kon,Supermarket,3,"Kiyimlar ko’rinishi yaxshi. lekin kechqurun kassada biroz navbat bo’ladi, uyga yaqin bo’lgani uchun kirib turaman.",neutral
+567,2026-12-04,Oqtepa Lavash,Restoran,Fast Food,4,"Ovqatlari juda mazali, ofitsiantlar juda xushmuomala va chaqqon.",positive
+568,2026-12-04,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,5,Lavash va burgerlari juda to’yimli. ofitsiantlar juda xushmuomala va chaqqon. hammaga tavsiya qilaman.,positive
+569,2026-12-04,Terra Pro,Do'kon,Kiyim-kechak,3,"Mahsulotlar sifati o’rtacha, ammo mening o’lchamim tugab qolgan ekan. kundalik xaridlar uchun bo’ladi.",neutral
+570,2026-12-04,Tandir House,Restoran,Milliy taomlar,4,"Taomlar ta‘mi o‘rtacha, ammo buyurtma sal kechikib keldi. umuman olganda bo‘ladi.",neutral
+571,2026-12-05,Texnomart,Do'kon,Elektronika,3,Narxlar bozor bilan deyarli bir xil. lekin yetkazib berish vaqti aniq emas.,neutral
+572,2026-12-05,Evos,Restoran,Fast Food,5,Lavash va burgerlari juda to’yimli. stollar har doim toza va ozoda. albatta yana kelamiz.,positive
+573,2026-12-05,Terra Pro,Do'kon,Kiyim-kechak,5,"Mahsulotlar har doim yangi va sarxil, kassada navbat yo‘q, hammaga tavsiya qilaman.",positive
+574,2026-12-05,Oqtepa Lavash,Restoran,Fast Food,1,"Taom sifati juda yomon, stollar kir va idishlar yaxshi yuvilmagan.",negative
+575,2026-12-05,Evos,Restoran,Fast Food,1,Oshning guruchi ezilib ketgan. hisobda ortiqcha summa qo‘shib yozishibdi. asabimiz buzildi.,negative
+576,2026-12-05,Chorsu Choyxonasi,Restoran,Milliy taomlar,2,Taom sifati juda yomon. xizmat ko'rsatish juda sekin va yomon. narxiga umuman arzimaydi.,negative
+577,2026-12-06,Evos,Restoran,Fast Food,4,Ovqatlari juda mazali. xizmat ko’rsatish darajasi yuqori.,positive
+578,2026-12-06,Makro,Do'kon,Supermarket,1,"Mahsulot sifati umuman yaxshi emas, do‘kon ichi tartibsiz va yoqimsiz hid bor, boshqa bu do‘konga kirmayman.",negative
+579,2026-12-06,Mediapark,Do'kon,Elektronika,1,"Mahsulot sifati umuman yaxshi emas — sotuvchi mijoz bilan qo'pol gaplashdi, boshqa bu do'konga kirmayman.",negative
+580,2026-12-06,Oqtepa Lavash,Restoran,Fast Food,1,Go‘shti yaxshi pishmagan ekan. xizmat ko‘rsatish juda sekin va yomon. asabimiz buzildi.,negative
+581,2026-12-06,Tandir House,Restoran,Milliy taomlar,5,Manti va somsalari uy taomidek mazali. buyurtmamiz 10 daqiqada tayyor bo'ldi. hammaga tavsiya qilaman.,positive
+582,2026-12-06,Texnomart,Do'kon,Elektronika,2,"Muddati o‘tgan mahsulotni sotishayotgan ekan — kassada 25 daqiqa navbatda turdik, narxlari haddan tashqari qimmat.",negative
+583,2026-12-07,Havas,Do'kon,Supermarket,3,Narxlar bozor bilan deyarli bir xil. faqat sotuvchilar biroz band ko’rindi.,neutral
+584,2026-12-07,Safia Qandolatchilik,Restoran,Kafe & Qandolat,3,Porsiyasi me'yorida — lekin narxlari biroz balandroq. alohida ajralib turadigan jihati yo'q.,neutral
+585,2026-12-07,Chorsu Choyxonasi,Restoran,Milliy taomlar,5,"Kofe va shirinliklari a'lo darajada, stollar har doim toza va ozoda. narxlari hamyonbop.",positive
+586,2026-12-07,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,5,Non va pishiriqlar bo'limi juda zo'r — bo'lib to'lash shartlari qulay. doim shu do'kondan xarid qilaman.,positive
+587,2026-12-07,Terra Pro,Do'kon,Kiyim-kechak,5,"Assortimenti juda keng. sotuvchilar juda muloyim va yordamga tayyor, hammaga tavsiya qilaman.",positive
+588,2026-12-08,Respect Kiyim Do'koni,Do'kon,Kiyim-kechak,4,"Non va pishiriqlar bo'limi juda zo'r. do'kon ichi keng va tartibli, doim shu do'kondan xarid qilaman.",positive
+589,2026-12-08,Bon! Kafe,Restoran,Kafe & Qandolat,1,Ovqatlari umuman mazali emas. administrator qo’pol muomala qildi.,negative
+590,2026-12-08,Tandir House,Restoran,Milliy taomlar,3,"Ovqatlari yomon emas, ammo avtoturargoh kichkina ekan, kundalik tushlik uchun normal.",neutral
+591,2026-12-09,Rayhon Milliy Taomlar,Restoran,Milliy taomlar,1,"Ovqatlari umuman mazali emas. yetkazib berish bir yarim soatga kechikdi, asabimiz buzildi.",negative
+592,2026-12-09,Havas,Do'kon,Supermarket,5,"Non va pishiriqlar bo’limi juda zo’r, onlayn buyurtma o’sha kuni yetib keldi, hammaga tavsiya qilaman.",positive
+593,2026-12-09,Mediapark,Do'kon,Elektronika,5,"Kiyimlarning matosi sifatli va tikilishi chiroyli, kassada navbat yo’q. hammaga tavsiya qilaman.",positive
+594,2026-12-09,Mediapark,Do'kon,Elektronika,4,"Oddiy supermarket, biroq ba’zi narsalar sal qimmatroq. kundalik xaridlar uchun bo’ladi.",neutral
+595,2026-12-09,Havas,Do'kon,Supermarket,5,Meva-sabzavotlar sifati a’lo. do’kon ichi keng va tartibli.,positive
+596,2026-12-09,Tandir House,Restoran,Milliy taomlar,4,"Porsiyasi me’yorida, lekin xodimlar soni kamroq ko’rindi, shunchaki oddiy joy.",neutral
+597,2026-12-10,Terra Pro,Do'kon,Kiyim-kechak,1,Meva-sabzavotlar ezilgan va sifatsiz. peshtaxtadagi narx bilan kassadagi narx mos kelmadi. pulga achinadi odam.,negative
+598,2026-12-10,Evos,Restoran,Fast Food,5,Lavash va burgerlari juda to’yimli. buyurtmamiz 10 daqiqada tayyor bo’ldi.,positive
+599,2026-12-10,Tandir House,Restoran,Milliy taomlar,3,"Porsiyasi me’yorida, faqat musiqa biroz baland qo’yilgan. o’rtacha baho qo’ysa bo’ladi.",neutral
+600,2026-12-10,Korzinka,Do'kon,Supermarket,4,Meva-sabzavotlar sifati a’lo — sotuvchilar juda muloyim va yordamga tayyor. xariddan juda mamnunman.,positive
