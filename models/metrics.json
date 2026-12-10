@@ -1,0 +1,82 @@
+{
+  "best_model": "Logistic Regression",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "train_size": 480,
+  "test_size": 120,
+  "total_samples": 600,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "cv_macro_f1": 1.0,
+  "per_class": {
+    "negative": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 40
+    },
+    "neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 40
+    },
+    "positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 40
+    }
+  },
+  "confusion_matrix": [
+    [
+      40,
+      0,
+      0
+    ],
+    [
+      0,
+      40,
+      0
+    ],
+    [
+      0,
+      0,
+      40
+    ]
+  ],
+  "model_comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_macro_f1": 1.0,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "test_weighted_f1": 1.0
+    },
+    {
+      "model": "Linear SVM (Calibrated)",
+      "cv_macro_f1": 1.0,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "test_weighted_f1": 1.0
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "cv_macro_f1": 1.0,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "test_weighted_f1": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "cv_macro_f1": 1.0,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "test_weighted_f1": 1.0
+    }
+  ]
+}
