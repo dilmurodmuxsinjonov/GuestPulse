@@ -156,7 +156,8 @@
 
             <div class="sample-chips">
               <span class="chips-label">Namuna:</span>
-              <button class="chip-btn" data-sample="Osh va shashliklari juda mazali ekan, ofitsiantlar ham chaqqon ishladi!">Ijobiy restoran</button>
+              <button class="chip-btn" data-sample="Osh va shashliklari juda mazali ekan, ofitsiantlar ham chaqqon ishladi!">Ijobiy (Lotin)</button>
+              <button class="chip-btn" data-sample="Овқатлари жуда мазали, хизмат аъло даражада!">Ijobiy (Kirill)</button>
               <button class="chip-btn" data-sample="Kassada 25 daqiqa navbatda turdik, sotuvchi ham qo'pol muomala qildi.">Salbiy do'kon</button>
               <button class="chip-btn" data-sample="Taomlari yomon emas, lekin narxlari biroz qimmatroq tuyuldi.">Neytral fikr</button>
               <button class="chip-btn" data-sample="Ovqati unchalik mazali emas, yetkazib berish ham kechikdi.">Inkor (emas)</button>
@@ -214,7 +215,10 @@
 
             <div class="upload-box">
               <input type="file" id="csv-file-input" accept=".csv" />
-              <button id="batch-btn" class="btn-secondary">CSV faylni tahlil qilish</button>
+              <div class="upload-actions">
+                <button id="batch-btn" class="btn-secondary">CSV faylni tahlil qilish</button>
+                <button id="download-sample-csv" class="btn-outline" type="button">Namuna CSV yuklash</button>
+              </div>
             </div>
 
             <div id="batch-result" class="batch-result hidden">
@@ -240,7 +244,10 @@
       <section id="tab-reviews" class="tab-panel">
         <div class="card">
           <div class="card-header">
-            <h2>Sharhlar Bazasi</h2>
+            <div>
+              <h2>Sharhlar Bazasi</h2>
+              <span class="subtitle" id="reviews-count-label"></span>
+            </div>
             <div class="explorer-filters">
               <select id="sentiment-filter" class="select-input">
                 <option value="all">Barcha kayfiyatlar</option>
@@ -345,6 +352,14 @@
               <tbody id="per-class-body"></tbody>
             </table>
           </div>
+        </div>
+
+        <div class="card" style="margin-top: 20px;">
+          <div class="card-header">
+            <h2>Model Tushuntirish (Eng Ta'sirchan O'zbekcha So'zlar)</h2>
+            <span class="badge">Explainability (TF-IDF Weights)</span>
+          </div>
+          <div id="top-features-grid" class="features-grid-3"></div>
         </div>
       </section>
     </main>

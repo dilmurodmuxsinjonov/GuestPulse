@@ -14,26 +14,46 @@ const TAB_TITLES = {
 let trendChart = null;
 let distChart = null;
 let aspectChart = null;
+let searchDebounceTimer = null;
 
-function sentimentBadge(sentiment) {
-  const label = SENTIMENT_UZ[sentiment] || sentiment;
-  return `<span class="sentiment-pill pill-${sentiment}">${label}</span>`;
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
-async function fetchDashboard() {
-  const category = document.getElementById("category-filter").value;
-  const sentiment = document.getElementById("sentiment-filter").value;
-  const search = document.getElementById("search-input").value.trim();
+function sentimentBadge(sentiment) {
+  const safe = escapeHtml(sentiment);
+  const label = escapeHtml(SENTIMENT_UZ[sentiment] || sentiment);
+  return `<span class="sentiment-pill pill-${safe}">${label}</span>`;
+}
 
-  const params = new URLSearchParams({ category, sentiment, search });
-  const res = await fetch(`/api/dashboard?${params.toString()}`);
-  const data = await res.json();
+async function fetchDashboard(options = { redrawCharts: true }) {
+  try {
+    const category = document.getElementById("category-filter").value;
+    const sentiment = document.getElementById("sentiment-filter").value;
+    const search = document.getElementById("search-input").value.trim();
 
-  renderKPIs(data.kpis);
-  renderCharts(data);
-  renderLeaderboard(data.business_leaderboard);
-  renderReviews(data.reviews);
-  renderModelMetrics(data.model_metrics);
+    const params = new URLSearchParams({ category, sentiment, search });
+    const res = await fetch(`/api/dashboard?${params.toString()}`);
+    if (!res.ok) {
+      throw new Error(`Server xatosi: ${res.status}`);
+    }
+    const data = await res.json();
+
+    renderKPIs(data.kpis);
+    if (options.redrawCharts) {
+      renderCharts(data);
+    }
+    renderLeaderboard(data.business_leaderboard);
+    renderReviews(data.reviews, data.reviews_total_filtered);
+    renderModelMetrics(data.model_metrics);
+  } catch (err) {
+    console.error("Dashboard yuklashda xatolik:", err);
+  }
 }
 
 function renderKPIs(kpis) {
@@ -46,6 +66,10 @@ function renderKPIs(kpis) {
 }
 
 function renderCharts(data) {
+  if (typeof Chart === "undefined") {
+    return;
+  }
+
   const months = data.monthly_trend.map((m) => m.month);
   const posSeries = data.monthly_trend.map((m) => m.positive);
   const neuSeries = data.monthly_trend.map((m) => m.neutral);
@@ -118,8 +142,8 @@ function renderLeaderboard(rows) {
     .map(
       (r) => `
       <tr>
-        <td><strong>${r.business_name}</strong></td>
-        <td>${r.category}</td>
+        <td><strong>${escapeHtml(r.business_name)}</strong></td>
+        <td>${escapeHtml(r.category)}</td>
         <td>${r.total}</td>
         <td><span class="mono-val">${r.positive_pct}%</span></td>
         <td><span class="mono-val">${r.avg_rating}</span></td>
@@ -129,7 +153,11 @@ function renderLeaderboard(rows) {
     .join("");
 }
 
-function renderReviews(rows) {
+function renderReviews(rows, totalFiltered) {
+  const countLabel = document.getElementById("reviews-count-label");
+  if (countLabel) {
+    countLabel.textContent = `${rows.length} / ${totalFiltered ?? rows.length} ta sharh ko'rsatilmoqda`;
+  }
   const tbody = document.getElementById("reviews-body");
   if (!rows.length) {
     tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:#64748b;">Mos sharhlar topilmadi</td></tr>`;
@@ -139,13 +167,13 @@ function renderReviews(rows) {
     .map(
       (r) => `
       <tr>
-        <td class="mono-val">${r.date}</td>
-        <td><strong>${r.business_name}</strong></td>
-        <td>${r.category}</td>
+        <td class="mono-val">${escapeHtml(r.date)}</td>
+        <td><strong>${escapeHtml(r.business_name)}</strong></td>
+        <td>${escapeHtml(r.category)}</td>
         <td class="mono-val">${r.rating}/5</td>
-        <td>${r.review_text}</td>
+        <td>${escapeHtml(r.review_text)}</td>
         <td>${sentimentBadge(r.sentiment)}</td>
-        <td>${r.aspects.map((a) => `<span class="aspect-tag">${a}</span>`).join(" ")}</td>
+        <td>${r.aspects.map((a) => `<span class="aspect-tag">${escapeHtml(a)}</span>`).join(" ")}</td>
       </tr>
     `
     )
@@ -165,7 +193,7 @@ function renderModelMetrics(m) {
     .map(
       (row) => `
       <tr>
-        <td><strong>${row.model}</strong></td>
+        <td><strong>${escapeHtml(row.model)}</strong></td>
         <td class="mono-val">${(row.cv_macro_f1 * 100).toFixed(2)}%</td>
         <td class="mono-val">${(row.test_accuracy * 100).toFixed(2)}%</td>
         <td class="mono-val">${(row.test_macro_f1 * 100).toFixed(2)}%</td>
@@ -180,10 +208,10 @@ function renderModelMetrics(m) {
   if (cm.length === 3) {
     let html = `<div class="cm-grid"><div></div>`;
     labels.forEach((l) => {
-      html += `<div class="cm-head">Pred: ${SENTIMENT_UZ[l]}</div>`;
+      html += `<div class="cm-head">Pred: ${escapeHtml(SENTIMENT_UZ[l])}</div>`;
     });
     cm.forEach((row, i) => {
-      html += `<div class="cm-head">Real: ${SENTIMENT_UZ[labels[i]]}</div>`;
+      html += `<div class="cm-head">Real: ${escapeHtml(SENTIMENT_UZ[labels[i]])}</div>`;
       row.forEach((val, j) => {
         const cls = i === j ? "cm-cell cm-diag" : "cm-cell cm-off";
         html += `<div class="${cls}">${val}</div>`;
@@ -209,44 +237,71 @@ function renderModelMetrics(m) {
       `;
     })
     .join("");
+
+  const topFeatures = m.top_features || {};
+  const tfGrid = document.getElementById("top-features-grid");
+  if (tfGrid) {
+    tfGrid.innerHTML = ["positive", "neutral", "negative"]
+      .map((cls) => {
+        const items = topFeatures[cls] || [];
+        return `
+          <div class="feature-col">
+            <h3>${sentimentBadge(cls)}</h3>
+            <div>
+              ${items
+                .map(
+                  (it) =>
+                    `<span class="feature-chip"><strong>${escapeHtml(it.token)}</strong> <span class="mono-val">${it.weight}</span></span>`
+                )
+                .join("")}
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+  }
 }
 
 async function runLivePredict() {
   const text = document.getElementById("live-input").value.trim();
   if (!text) return;
 
-  const res = await fetch("/api/predict", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ text }),
-  });
-  const data = await res.json();
-  if (!res.ok) {
-    alert(data.detail || "Xatolik yuz berdi");
-    return;
+  try {
+    const res = await fetch("/api/predict", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text }),
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      alert(data.detail || "Xatolik yuz berdi");
+      return;
+    }
+
+    document.getElementById("predict-result").classList.remove("hidden");
+    const badge = document.getElementById("res-sentiment-badge");
+    badge.className = `sentiment-pill pill-${data.sentiment}`;
+    badge.textContent = SENTIMENT_UZ[data.sentiment] || data.sentiment;
+    document.getElementById("res-confidence").textContent = `${(data.confidence * 100).toFixed(1)}%`;
+
+    const pPos = (data.probabilities.positive * 100).toFixed(1);
+    const pNeu = (data.probabilities.neutral * 100).toFixed(1);
+    const pNeg = (data.probabilities.negative * 100).toFixed(1);
+
+    document.getElementById("bar-pos").style.width = `${pPos}%`;
+    document.getElementById("bar-neu").style.width = `${pNeu}%`;
+    document.getElementById("bar-neg").style.width = `${pNeg}%`;
+    document.getElementById("val-pos").textContent = `${pPos}%`;
+    document.getElementById("val-neu").textContent = `${pNeu}%`;
+    document.getElementById("val-neg").textContent = `${pNeg}%`;
+
+    document.getElementById("res-aspects").innerHTML = data.aspects
+      .map((a) => `<span class="aspect-tag">${escapeHtml(a)}</span>`)
+      .join("");
+    document.getElementById("res-normalized").textContent = data.normalized_text || "—";
+  } catch (err) {
+    alert("Server bilan aloqada xatolik yuz berdi.");
   }
-
-  document.getElementById("predict-result").classList.remove("hidden");
-  const badge = document.getElementById("res-sentiment-badge");
-  badge.className = `sentiment-pill pill-${data.sentiment}`;
-  badge.textContent = SENTIMENT_UZ[data.sentiment] || data.sentiment;
-  document.getElementById("res-confidence").textContent = `${(data.confidence * 100).toFixed(1)}%`;
-
-  const pPos = (data.probabilities.positive * 100).toFixed(1);
-  const pNeu = (data.probabilities.neutral * 100).toFixed(1);
-  const pNeg = (data.probabilities.negative * 100).toFixed(1);
-
-  document.getElementById("bar-pos").style.width = `${pPos}%`;
-  document.getElementById("bar-neu").style.width = `${pNeu}%`;
-  document.getElementById("bar-neg").style.width = `${pNeg}%`;
-  document.getElementById("val-pos").textContent = `${pPos}%`;
-  document.getElementById("val-neu").textContent = `${pNeu}%`;
-  document.getElementById("val-neg").textContent = `${pNeg}%`;
-
-  document.getElementById("res-aspects").innerHTML = data.aspects
-    .map((a) => `<span class="aspect-tag">${a}</span>`)
-    .join("");
-  document.getElementById("res-normalized").textContent = data.normalized_text || "—";
 }
 
 async function runBatchAnalyze() {
@@ -258,33 +313,53 @@ async function runBatchAnalyze() {
   const formData = new FormData();
   formData.append("file", fileInput.files[0]);
 
-  const res = await fetch("/api/analyze-batch", { method: "POST", body: formData });
-  const data = await res.json();
-  if (!res.ok) {
-    alert(data.detail || "CSV tahlilida xatolik.");
-    return;
+  try {
+    const res = await fetch("/api/analyze-batch", { method: "POST", body: formData });
+    const data = await res.json();
+    if (!res.ok) {
+      alert(data.detail || "CSV tahlilida xatolik.");
+      return;
+    }
+
+    document.getElementById("batch-result").classList.remove("hidden");
+    const s = data.summary;
+    document.getElementById("batch-summary").innerHTML = `
+      <span class="badge">Jami: ${s.total}</span>
+      <span class="sentiment-pill pill-positive">Ijobiy: ${s.positive}</span>
+      <span class="sentiment-pill pill-neutral">Neytral: ${s.neutral}</span>
+      <span class="sentiment-pill pill-negative">Salbiy: ${s.negative}</span>
+    `;
+
+    document.getElementById("batch-body").innerHTML = data.results
+      .map(
+        (r) => `
+        <tr>
+          <td>${escapeHtml(r.text)}</td>
+          <td>${sentimentBadge(r.sentiment)}</td>
+          <td class="mono-val">${(r.confidence * 100).toFixed(1)}%</td>
+        </tr>
+      `
+      )
+      .join("");
+  } catch (err) {
+    alert("CSV faylni yuborishda xatolik yuz berdi.");
   }
+}
 
-  document.getElementById("batch-result").classList.remove("hidden");
-  const s = data.summary;
-  document.getElementById("batch-summary").innerHTML = `
-    <span class="badge">Jami: ${s.total}</span>
-    <span class="sentiment-pill pill-positive">Ijobiy: ${s.positive}</span>
-    <span class="sentiment-pill pill-neutral">Neytral: ${s.neutral}</span>
-    <span class="sentiment-pill pill-negative">Salbiy: ${s.negative}</span>
-  `;
-
-  document.getElementById("batch-body").innerHTML = data.results
-    .map(
-      (r) => `
-      <tr>
-        <td>${r.text}</td>
-        <td>${sentimentBadge(r.sentiment)}</td>
-        <td class="mono-val">${(r.confidence * 100).toFixed(1)}%</td>
-      </tr>
-    `
-    )
-    .join("");
+function downloadSampleCsv() {
+  const csvContent =
+    "review_text\n" +
+    "\"Osh va shashliklari juda mazali, ofitsiantlar chaqqon!\"\n" +
+    "\"Kassada 25 daqiqa navbatda turdik, sotuvchi qo'pol gapirdi.\"\n" +
+    "\"Taomlari yomon emas, lekin narxlari biroz qimmatroq.\"\n" +
+    "\"Овқатлари жуда мазали, хизмат аъло!\"\n";
+  const blob = new Blob(["\ufeff" + csvContent], { type: "text/csv;charset=utf-8;" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "guestpulse_namuna.csv";
+  a.click();
+  URL.revokeObjectURL(url);
 }
 
 function setupEventListeners() {
@@ -299,11 +374,15 @@ function setupEventListeners() {
     });
   });
 
-  document.getElementById("category-filter").addEventListener("change", fetchDashboard);
-  document.getElementById("sentiment-filter").addEventListener("change", fetchDashboard);
-  document.getElementById("search-input").addEventListener("input", fetchDashboard);
+  document.getElementById("category-filter").addEventListener("change", () => fetchDashboard({ redrawCharts: true }));
+  document.getElementById("sentiment-filter").addEventListener("change", () => fetchDashboard({ redrawCharts: false }));
+  document.getElementById("search-input").addEventListener("input", () => {
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => fetchDashboard({ redrawCharts: false }), 250);
+  });
   document.getElementById("predict-btn").addEventListener("click", runLivePredict);
   document.getElementById("batch-btn").addEventListener("click", runBatchAnalyze);
+  document.getElementById("download-sample-csv").addEventListener("click", downloadSampleCsv);
 
   document.querySelectorAll(".chip-btn").forEach((chip) => {
     chip.addEventListener("click", () => {
@@ -314,4 +393,4 @@ function setupEventListeners() {
 }
 
 setupEventListeners();
-fetchDashboard();
+fetchDashboard({ redrawCharts: true });

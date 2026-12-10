@@ -1,4 +1,4 @@
-"""Generate a realistic Uzbek-language customer reviews dataset for shops and restaurants."""
+"""Generate a diverse, realistic Uzbek-language customer reviews dataset (Latin & Cyrillic)."""
 
 from __future__ import annotations
 
@@ -33,117 +33,64 @@ BUSINESSES = {
     ],
 }
 
-RESTAURANT_POSITIVE = [
-    "Ovqatlari juda mazali, ayniqsa oshi va shashligi og'izda eriydi, albatta yana kelamiz.",
-    "Ofitsiantlar juda xushmuomala va chaqqon, buyurtmamiz 10 daqiqada tayyor bo'ldi.",
-    "Interyer toza va shinam, oilaviy tushlik qilish uchun ajoyib joy ekan.",
-    "Porsiyalar katta va narxlari hamyonbop, sifatiga gap yo'q.",
-    "Nonushta va kofe juda zo'r, xodimlar doimo tabassum bilan kutib olishadi.",
-    "Yetkazib berish juda tez ishladi, taomlar issiq holatda yetib keldi.",
-    "Kaboblari yumshoq va sersuv, salatlar ham yangi mahsulotlardan tayyorlangan.",
-    "Bolalar uchun ham alohida burchak bor ekan, oilamizga juda yoqdi.",
-    "Manti va somsalari xuddi uy taomidek mazali, oshpazlarga rahmat!",
-    "Dessertlari yangi va juda shirin, choy ham ajoyib damlangan.",
-    "Xizmat ko'rsatish darajasi yuqori, stollar har doim toza va ozoda.",
-    "Lavashi juda mazali va to'yimli, sousi ham me'yorida solingan.",
-    "Bayram kunlari ham tartib-intizom zo'r, kutish vaqti deyarli bo'lmadi.",
-    "Tovuq qanotchalari qarsildoq va mazali, do'stlar bilan borishga zo'r joy.",
-    "Ichimliklar salqin, taomlar esa issiq va xushbo'y, hammasi a'lo darajada.",
+REST_POS_CLAUSES = [
+    ["Ovqatlari juda mazali", "Osh va shashliklari og'izda eriydi", "Taomlari issiq va xushbo'y", "Kaboblari yumshoq va sersuv", "Lavash va burgerlari juda to'yimli", "Kofe va shirinliklari a'lo darajada", "Manti va somsalari uy taomidek mazali"],
+    ["ofitsiantlar juda xushmuomala va chaqqon", "xizmat ko'rsatish darajasi yuqori", "buyurtmamiz 10 daqiqada tayyor bo'ldi", "yetkazib berish juda tez ishladi", "xodimlar tabassum bilan kutib olishadi", "stollar har doim toza va ozoda"],
+    ["narxlari hamyonbop", "interyeri shinam va yorug'", "oilaviy tushlik qilish uchun ajoyib joy", "albatta yana kelamiz", "hammaga tavsiya qilaman", "do'stlar bilan borishga zo'r joy"],
 ]
 
-RESTAURANT_NEUTRAL = [
-    "Ovqatlari yomon emas, lekin narxlari biroz balandroq tuyuldi.",
-    "Taomlar mazali, biroq dam olish kunlari joy topish qiyinroq ekan.",
-    "O'rtacha restoran, menyuda tanlov ko'p, lekin alohida ajralib turadigan jihati yo'q.",
-    "Ofitsiantlar yaxshi ishladi, faqat buyurtma biroz kechikib keldi.",
-    "Kofesi oddiy, shirinliklari esa yaxshi, narxi o'rtacha.",
-    "Joyi shinam, lekin musiqa biroz baland qo'yilgan ekan.",
-    "Lavashning ta'mi yaxshi, ammo kartoshka fri biroz sovuqroq keldi.",
-    "Xizmat ko'rsatish normal, lekin avtoturargoh kichkina ekan.",
-    "Somsasi mazali, lekin choyni ancha kutib qoldik.",
-    "Umuman olganda yomon emas, shunchaki oddiy kundalik ovqatlanish uchun bo'ladi.",
-    "Porsiya hajmi o'rtacha, qorin to'yadi, lekin yana qo'shimcha zakaz berishga to'g'ri keldi.",
-    "Tozaligi yaxshi, ammo xodimlar soni kamroq ko'rindi.",
+REST_NEU_CLAUSES = [
+    ["Ovqatlari yomon emas", "Taomlar ta'mi o'rtacha", "Menyuda tanlov yetarli", "Kofesi oddiyroq", "Porsiyasi me'yorida", "Lavashi yaxshi chiqqan", "Taomlari mazali"],
+    ["lekin narxlari biroz balandroq", "ammo buyurtma sal kechikib keldi", "biroq dam olish kunlari joy topish qiyin", "faqat musiqa biroz baland qo'yilgan", "lekin xodimlar soni kamroq ko'rindi", "ammo avtoturargoh kichkina ekan"],
+    ["umuman olganda bo'ladi", "kundalik tushlik uchun normal", "alohida ajralib turadigan jihati yo'q", "o'rtacha baho qo'ysa bo'ladi", "shunchaki oddiy joy"],
 ]
 
-RESTAURANT_NEGATIVE = [
-    "Ofitsiantni 20 daqiqa kutdik, umuman e'tibor berishmadi, xizmat juda yomon.",
-    "Ovqat sovuq va sho'r bo'lib keldi, narxiga umuman arzimaydi.",
-    "Stollar kir, idish-tovoqlar yaxshi yuvilmagan ekan, ishtahamiz bo'g'ildi.",
-    "Yetkazib berish 1.5 soatga kechikdi, buyurtma ham noto'g'ri keldi.",
-    "Narxlari osmon, porsiyasi esa juda kichkina, boshqa kelmaymiz.",
-    "Go'sht yaxshi pishmagan va hidi bor edi, juda hafsalamiz pir bo'ldi.",
-    "Administrator qo'pol muomala qildi, mijozlarga hurmat yo'q ekan.",
-    "Kofe suvdek bemaza, desert esa kechagi qolib ketgan narsaga o'xshaydi.",
-    "Hisobda ortiqcha narsa qo'shib yozishibdi, tekshirmasak aldab ketisharkan.",
-    "Fast food bo'lishiga qaramay juda sekin ishlashadi, navbat cho'zilib ketgan.",
-    "Salat ichidan begona narsa chiqdi, gigiyena qoidalariga umuman rioya qilinmaydi.",
-    "Konditsioner ishlamayapti, ichkarida havo dim va issiq.",
-    "Oshning guruchi ezilib ketgan, yog'i ham haddan tashqari ko'p.",
-    "Buyurtmani bekor qilishga majbur bo'ldik, chunki 40 daqiqada ham tayyor bo'lmadi.",
-    "Xizmat sifati oxirgi paytda keskin tushib ketgan, afsus.",
+REST_NEG_CLAUSES = [
+    ["Ovqatlari umuman mazali emas", "Taom sovuq va sho'r bo'lib keldi", "Go'shti yaxshi pishmagan ekan", "Kofesi suvdek bemaza", "Oshning guruchi ezilib ketgan", "Taom sifati juda yomon", "Ovqatlar yaxshi emas"],
+    ["ofitsiantni 25 daqiqa kutdik", "xizmat ko'rsatish juda sekin va yomon", "administrator qo'pol muomala qildi", "yetkazib berish bir yarim soatga kechikdi", "stollar kir va idishlar yaxshi yuvilmagan", "hisobda ortiqcha summa qo'shib yozishibdi"],
+    ["narxiga umuman arzimaydi", "boshqa bu yerga kelmaymiz", "juda hafsalamiz pir bo'ldi", "tavsiya qilmayman", "asabimiz buzildi"],
 ]
 
-SHOP_POSITIVE = [
-    "Mahsulotlar har doim yangi va sarxil, meva-sabzavotlar sifati a'lo.",
-    "Kassada navbat yo'q, sotuvchilar juda muloyim va yordamga tayyor.",
-    "Chegirmalar va aksiyalar tez-tez bo'lib turadi, narxlar hamyonbop.",
-    "Do'kon ichi keng, yorug' va tartibli, kerakli narsani topish juda oson.",
-    "Kiyimlarning matosi sifatli va tikilishi chiroyli, o'lchamlar hammasi bor.",
-    "Texnika mahsulotlariga rasmiy kafolat berishdi, maslahatchi hamma narsani tushuntirdi.",
-    "Onlayn buyurtma qilgan edim, xuddi o'sha kuni eshiktagacha olib kelib berishdi.",
-    "Non va pishiriqlar bo'limi juda zo'r, hamma narsa issiq va mazali.",
-    "Mahsulotlar assortimenti keng, boshqa do'konlarda topilmagan narsani shu yerdan oldim.",
-    "Sotuvchi qiz juda samimiy, tanlashda yaxshi maslahat berdi, rahmat!",
-    "Qadoqlash juda chiroyli va mustahkam, sovg'a uchun ham zo'r tanlov.",
-    "Narx yorliqlari aniq qo'yilgan, kassa chekida ham hammasi to'g'ri chiqdi.",
-    "Bo'lib to'lash shartlari qulay va tez rasmiylashtirildi.",
-    "Tozalik va tartib zo'r, aravachalar ham toza va soz holatda.",
-    "Sut mahsulotlarining muddati hammasi yangi, doim shu do'kondan xarid qilaman.",
+SHOP_POS_CLAUSES = [
+    ["Mahsulotlar har doim yangi va sarxil", "Meva-sabzavotlar sifati a'lo", "Kiyimlarning matosi sifatli va tikilishi chiroyli", "Texnika mahsulotlariga rasmiy kafolat berishdi", "Non va pishiriqlar bo'limi juda zo'r", "Assortimenti juda keng"],
+    ["kassada navbat yo'q", "sotuvchilar juda muloyim va yordamga tayyor", "narxlar hamyonbop va chegirmalar ko'p", "do'kon ichi keng va tartibli", "onlayn buyurtma o'sha kuni yetib keldi", "bo'lib to'lash shartlari qulay"],
+    ["doim shu do'kondan xarid qilaman", "hammaga tavsiya qilaman", "xariddan juda mamnunman", "rahmat, barakalla!", "sifatiga gap yo'q"],
 ]
 
-SHOP_NEUTRAL = [
-    "Do'kon yaxshi, lekin kechqurun kassalarda biroz navbat bo'ladi.",
-    "Assortiment yomon emas, ammo ba'zi mahsulotlarning narxi bozordan qimmatroq.",
-    "Oddiy supermarket, kundalik xaridlar uchun qulay, lekin alohida yangilik yo'q.",
-    "Kiyimlar chiroyli, faqat mening o'lchamim tugab qolgan ekan.",
-    "Sotuvchilar normal muomala qiladi, lekin ko'pincha band bo'lishadi.",
-    "Mahsulotlar joylashuvi tushunarli, lekin avtoturargohda joy kam.",
-    "Chegirmalar bor, lekin faqat ma'lum kartalar orqali amal qilar ekan.",
-    "Sifati o'rtacha, narxiga mos keladi.",
-    "Yetkazib berish xizmati bor, lekin vaqtini aniq aytishmaydi.",
-    "Ichkarida havo yaxshi, biroq kassa soni kamroq ishlayapti.",
-    "Mahsulotlar bor, lekin yangi kolleksiya hali kelmagan ekan.",
-    "Umuman olganda yomon emas, uyga yaqin bo'lgani uchun kirib turaman.",
+SHOP_NEU_CLAUSES = [
+    ["Do'kon assortimenti yomon emas", "Mahsulotlar sifati o'rtacha", "Oddiy supermarket", "Kiyimlar ko'rinishi yaxshi", "Narxlar bozor bilan deyarli bir xil", "Tovarlar yangi"],
+    ["lekin kechqurun kassada biroz navbat bo'ladi", "ammo mening o'lchamim tugab qolgan ekan", "biroq ba'zi narsalar sal qimmatroq", "faqat sotuvchilar biroz band ko'rindi", "lekin yetkazib berish vaqti aniq emas"],
+    ["uyga yaqin bo'lgani uchun kirib turaman", "kundalik xaridlar uchun bo'ladi", "o'rtacha xizmat", "yomon ham emas, zo'r ham emas"],
 ]
 
-SHOP_NEGATIVE = [
-    "Muddati o'tgan sut mahsulotini sotishayotgan ekan, juda ehtiyotsizlik!",
-    "Peshtaxtadagi narx bilan kassadagi narx umuman to'g'ri kelmadi, aldashyapti.",
-    "Kassada faqat bitta odam ishlayapti, 25 daqiqa navbatda turdik.",
-    "Sotuvchi mijoz bilan qo'pol gaplashdi, savol bersangiz javob berishni xohlamaydi.",
-    "Sotib olgan texnikam 2 kunda buzilib qoldi, almashtirib berishni cho'zishyapti.",
-    "Meva-sabzavotlar ezilgan va chiriy boshlagan, sifati juda past.",
-    "Kiyim bir marta yuvishda rangi chiqib ketdi, sifatsiz mato ekan.",
-    "Do'kon ichi tartibsiz, pollar kir va yoqimsiz hid bor.",
-    "Qaytarib berish xizmati juda yomon, chek bo'lsa ham bosh og'riq qilishdi.",
-    "Narxlar haddan tashqari qimmat, xuddi shu narsa qo'shni do'konda arzonroq.",
-    "Onlayn buyurtmada boshqa rangdagi mahsulotni yuborishibdi, javobgarlik yo'q.",
-    "Qorovul haddan tashqari shubha bilan qaraydi, o'zingizni noqulay his qilasiz.",
-    "Aksiya deb yozib qo'yishgan, lekin kassada eski narxda hisoblashdi.",
-    "Paketlar sifatsiz, uyga yetmasdan yirtilib ketdi.",
-    "Xizmat ko'rsatish nol, boshqa bu do'konga kirmayman.",
+SHOP_NEG_CLAUSES = [
+    ["Muddati o'tgan mahsulotni sotishayotgan ekan", "Meva-sabzavotlar ezilgan va sifatsiz", "Kiyim bir yuvishda rangi chiqib ketdi", "Sotib olgan texnikam 2 kunda buzilib qoldi", "Mahsulot sifati umuman yaxshi emas", "Tovarlar eskirib qolgan"],
+    ["kassada 25 daqiqa navbatda turdik", "sotuvchi mijoz bilan qo'pol gaplashdi", "peshtaxtadagi narx bilan kassadagi narx mos kelmadi", "qaytarib berish xizmati juda yomon", "do'kon ichi tartibsiz va yoqimsiz hid bor"],
+    ["narxlari haddan tashqari qimmat", "boshqa bu do'konga kirmayman", "mijozlarga hurmat yo'q ekan", "pulga achinadi odam", "tavsiya qilmayman"],
 ]
 
-# Contextual modifiers to create rich, realistic linguistic variety in Uzbek
-PREFIXES_POS = ["", "Rostdan ham ", "Albatta, ", "Juda zo'r joy: ", "Mengacha yoqdi: ", "Tavsiya qilaman! "]
-SUFFIXES_POS = ["", " Rahmat!", " Barakalla!", " 5 ball!", " Yana kelamiz.", " Zo'r!"]
-
-PREFIXES_NEU = ["", "Umuman olganda, ", "Menimcha, ", "Xulosa qilib aytsam, ", "Qisqasi, "]
-SUFFIXES_NEU = ["", " Bo'ladi.", " Yomon emas.", " O'rtacha.", " Shunaqa gaplar."]
-
-PREFIXES_NEG = ["", "Afsuski, ", "Juda yomon: ", "Asabim buzildi, ", "Tavsiya qilmayman! ", "Achinarli holat: "]
-SUFFIXES_NEG = ["", " Afsus!", " Juda yomon!", " Qayta kirmayman.", " E'tibor beringlar!"]
+# Real-world short, colloquial, and Cyrillic reviews (for genuine generalization)
+REALISTIC_EXTRAS = [
+    ("Restoran", "positive", 5, "Zo'r joy, oshga gap yo'q!"),
+    ("Restoran", "positive", 5, "Овқатлари жуда мазали, хизмат аъло даражада!"),
+    ("Restoran", "positive", 4, "Kabob va salatlar mazali, tez olib kelishdi."),
+    ("Restoran", "positive", 5, "Чойхона тоза ва шинам, оилавий боришга зўр."),
+    ("Restoran", "neutral", 3, "Yomon emas, lekin narxi qimmatroq."),
+    ("Restoran", "neutral", 3, "Овқати яхши, фақат официантни озроқ кутдик."),
+    ("Restoran", "neutral", 3, "O'rtacha kafe, alohida maqtaydigan joyi yo'q."),
+    ("Restoran", "negative", 1, "Mazasi yo'q, sovuq olib kelishdi."),
+    ("Restoran", "negative", 1, "Официант қўпол муомала қилди, бошқа келмаймиз."),
+    ("Restoran", "negative", 2, "Narxi juda qimmat, porsiyasi kichkina."),
+    ("Do'kon", "positive", 5, "Mahsulotlar yangi, kassa tez ishlaydi."),
+    ("Do'kon", "positive", 5, "Дўкон жуда тартибли, нархлари ҳамёнбоп."),
+    ("Do'kon", "positive", 4, "Chegirmalar zo'r, xizmat ko'rsatish yaxshi."),
+    ("Do'kon", "neutral", 3, "Oddiy do'kon, ba'zi narsalar qimmat."),
+    ("Do'kon", "neutral", 3, "Кассада бироз навбат бор, лекин умуман яхши."),
+    ("Do'kon", "neutral", 4, "Assortiment yaxshi, faqat avtoturargoh tor."),
+    ("Do'kon", "negative", 1, "Muddati o'tgan mahsulot chiqdi, juda yomon!"),
+    ("Do'kon", "negative", 1, "Нархлар жуда қиммат, сотувчилар эътиборсиз."),
+    ("Do'kon", "negative", 2, "Sifati past, qaytarib berish muammo bo'ldi."),
+]
 
 APOSTROPHE_VARIANTS = ["'", "‘", "’"]
 
@@ -151,45 +98,70 @@ APOSTROPHE_VARIANTS = ["'", "‘", "’"]
 def vary_apostrophes(text: str, rng: random.Random) -> str:
     """Randomly vary Uzbek apostrophe style to mimic real user input."""
     choice = rng.choice(APOSTROPHE_VARIANTS)
-    if choice == "'":
-        return text
-    return text.replace("'", choice)
+    return text if choice == "'" else text.replace("'", choice)
 
 
-def build_dataset(target_per_group: int = 90) -> pd.DataFrame:
-    """Build a balanced, realistic Uzbek review dataset across Restoran and Do'kon."""
+def compose_review(clauses: list[list[str]], rng: random.Random) -> str:
+    """Combine 2 or 3 independent clauses with natural punctuation."""
+    c1 = rng.choice(clauses[0])
+    c2 = rng.choice(clauses[1])
+    use_third = rng.random() < 0.65
+    if use_third:
+        c3 = rng.choice(clauses[2])
+        sep1 = rng.choice([", ", ". ", " — "])
+        sep2 = rng.choice([", ", ". "])
+        text = f"{c1}{sep1}{c2}{sep2}{c3}."
+    else:
+        sep = rng.choice([", ", ". "])
+        text = f"{c1}{sep}{c2}."
+    return vary_apostrophes(text, rng)
+
+
+def build_dataset(target_per_group: int = 110) -> pd.DataFrame:
+    """Build a diverse, balanced Uzbek review dataset across Restoran and Do'kon."""
     rng = random.Random(SEED)
     end_date = datetime(2026, 12, 10)
     start_date = end_date - timedelta(days=180)
 
     pools = {
-        ("Restoran", "positive"): (RESTAURANT_POSITIVE, PREFIXES_POS, SUFFIXES_POS, [5, 5, 5, 4]),
-        ("Restoran", "neutral"): (RESTAURANT_NEUTRAL, PREFIXES_NEU, SUFFIXES_NEU, [3, 3, 4, 3]),
-        ("Restoran", "negative"): (RESTAURANT_NEGATIVE, PREFIXES_NEG, SUFFIXES_NEG, [1, 1, 2, 1]),
-        ("Do'kon", "positive"): (SHOP_POSITIVE, PREFIXES_POS, SUFFIXES_POS, [5, 5, 4, 5]),
-        ("Do'kon", "neutral"): (SHOP_NEUTRAL, PREFIXES_NEU, SUFFIXES_NEU, [3, 3, 4, 3]),
-        ("Do'kon", "negative"): (SHOP_NEGATIVE, PREFIXES_NEG, SUFFIXES_NEG, [1, 1, 2, 1]),
+        ("Restoran", "positive"): (REST_POS_CLAUSES, [5, 5, 5, 4]),
+        ("Restoran", "neutral"): (REST_NEU_CLAUSES, [3, 3, 4, 3]),
+        ("Restoran", "negative"): (REST_NEG_CLAUSES, [1, 1, 2, 1]),
+        ("Do'kon", "positive"): (SHOP_POS_CLAUSES, [5, 5, 4, 5]),
+        ("Do'kon", "neutral"): (SHOP_NEU_CLAUSES, [3, 3, 4, 3]),
+        ("Do'kon", "negative"): (SHOP_NEG_CLAUSES, [1, 1, 2, 1]),
     }
 
     rows = []
     seen_texts = set()
     review_id = 1
 
-    for (category, sentiment), (templates, prefixes, suffixes, rating_choices) in pools.items():
-        count = 0
+    # Add realistic short & Cyrillic examples first
+    for category, sentiment, rating, text in REALISTIC_EXTRAS:
+        business_name, subcategory = rng.choice(BUSINESSES[category])
+        days_offset = rng.randint(0, 180)
+        date_str = (start_date + timedelta(days=days_offset)).strftime("%Y-%m-%d")
+        seen_texts.add(text.lower())
+        rows.append(
+            {
+                "id": review_id,
+                "date": date_str,
+                "business_name": business_name,
+                "category": category,
+                "subcategory": subcategory,
+                "rating": rating,
+                "review_text": text,
+                "sentiment": sentiment,
+            }
+        )
+        review_id += 1
+
+    for (category, sentiment), (clauses, rating_choices) in pools.items():
+        count = sum(1 for r in rows if r["category"] == category and r["sentiment"] == sentiment)
         attempts = 0
-        while count < target_per_group and attempts < target_per_group * 20:
+        while count < target_per_group and attempts < target_per_group * 30:
             attempts += 1
-            base = rng.choice(templates)
-            pref = rng.choice(prefixes)
-            suff = rng.choice(suffixes)
-
-            if pref and base[0].isupper():
-                text = pref + base[0].lower() + base[1:] + suff
-            else:
-                text = pref + base + suff
-
-            text = vary_apostrophes(text.strip(), rng)
+            text = compose_review(clauses, rng)
             norm_key = text.lower()
             if norm_key in seen_texts:
                 continue
@@ -223,7 +195,7 @@ def build_dataset(target_per_group: int = 90) -> pd.DataFrame:
 def main() -> None:
     out_path = Path(__file__).resolve().parents[2] / "data" / "uzbek_reviews.csv"
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    df = build_dataset(target_per_group=90)
+    df = build_dataset(target_per_group=110)
     df.to_csv(out_path, index=False, encoding="utf-8-sig")
     print(f"Saved {len(df)} reviews to {out_path}")
     print(df.groupby(["category", "sentiment"]).size())

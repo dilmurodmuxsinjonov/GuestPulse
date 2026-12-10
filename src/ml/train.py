@@ -1,4 +1,4 @@
-"""Train and evaluate Uzbek sentiment classification models for GuestPulse."""
+"""Train, benchmark, and explain Uzbek sentiment classification models for GuestPulse."""
 
 from __future__ import annotations
 
@@ -79,6 +79,32 @@ def get_candidate_models() -> dict[str, Any]:
     }
 
 
+def extract_top_features(pipeline: Pipeline, top_n: int = 10) -> dict[str, list[dict[str, Any]]]:
+    """Extract top predictive Uzbek word n-grams per sentiment class."""
+    features_union: FeatureUnion = pipeline.named_steps["features"]
+    word_vec: TfidfVectorizer = dict(features_union.transformer_list)["word_tfidf"]
+    word_names = word_vec.get_feature_names_out()
+    n_word = len(word_names)
+
+    clf = pipeline.named_steps["classifier"]
+    if not hasattr(clf, "coef_"):
+        return {}
+
+    coefs = clf.coef_
+    classes = list(clf.classes_)
+    top_tokens: dict[str, list[dict[str, Any]]] = {}
+
+    for idx, cls in enumerate(classes):
+        word_coefs = coefs[idx][:n_word]
+        top_indices = np.argsort(word_coefs)[::-1][:top_n]
+        top_tokens[str(cls)] = [
+            {"token": str(word_names[i]), "weight": round(float(word_coefs[i]), 3)}
+            for i in top_indices
+            if word_coefs[i] > 0
+        ]
+    return top_tokens
+
+
 def train_and_evaluate() -> dict[str, Any]:
     """Train candidate pipelines, benchmark with CV + test split, and save the best."""
     data_path = PROJECT_ROOT / "data" / "uzbek_reviews.csv"
@@ -144,6 +170,15 @@ def train_and_evaluate() -> dict[str, Any]:
 
     # Refit winning pipeline on full dataset for production inference
     best_pipeline.fit(X, y)
+    top_features = extract_top_features(best_pipeline, top_n=10)
+    if not top_features:
+        # Fallback to LogisticRegression for interpretability if winning model lacks coef_
+        lr_pipe = Pipeline(
+            [("features", build_vectorizer()), ("classifier", LogisticRegression(max_iter=1000, C=2.0, random_state=42))]
+        )
+        lr_pipe.fit(X, y)
+        top_features = extract_top_features(lr_pipe, top_n=10)
+
     model_path = models_dir / "sentiment_pipeline.joblib"
     joblib.dump(best_pipeline, model_path)
 
@@ -171,6 +206,7 @@ def train_and_evaluate() -> dict[str, Any]:
         "model_comparison": sorted(
             comparison, key=lambda x: x["test_macro_f1"], reverse=True
         ),
+        "top_features": top_features,
     }
 
     metrics_path = models_dir / "metrics.json"
