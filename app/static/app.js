@@ -81,15 +81,19 @@ function renderCharts(data) {
     data: {
       labels: months,
       datasets: [
-        { label: "Ijobiy", data: posSeries, borderColor: "#059669", backgroundColor: "rgba(5,150,105,0.1)", tension: 0.3, fill: true },
-        { label: "Neytral", data: neuSeries, borderColor: "#d97706", backgroundColor: "rgba(217,119,6,0.08)", tension: 0.3, fill: false },
-        { label: "Salbiy", data: negSeries, borderColor: "#e11d48", backgroundColor: "rgba(225,29,72,0.1)", tension: 0.3, fill: true },
+        { label: "Ijobiy", data: posSeries, borderColor: "#059669", backgroundColor: "rgba(5,150,105,0.08)", borderWidth: 2, pointRadius: 2.5, tension: 0.35, fill: true },
+        { label: "Neytral", data: neuSeries, borderColor: "#d97706", backgroundColor: "rgba(217,119,6,0.05)", borderWidth: 2, pointRadius: 2.5, tension: 0.35, fill: false },
+        { label: "Salbiy", data: negSeries, borderColor: "#e11d48", backgroundColor: "rgba(225,29,72,0.08)", borderWidth: 2, pointRadius: 2.5, tension: 0.35, fill: true },
       ],
     },
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      plugins: { legend: { position: "bottom" } },
+      scales: {
+        x: { grid: { display: false } },
+        y: { grid: { color: "#f1f5f9" } },
+      },
+      plugins: { legend: { position: "bottom", labels: { boxWidth: 10, font: { size: 11 } } } },
     },
   });
 
@@ -103,15 +107,16 @@ function renderCharts(data) {
         {
           data: [dist.positive, dist.neutral, dist.negative],
           backgroundColor: ["#059669", "#d97706", "#e11d48"],
-          borderWidth: 0,
+          borderWidth: 2,
+          borderColor: "#ffffff",
         },
       ],
     },
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      cutout: "65%",
-      plugins: { legend: { position: "bottom" } },
+      cutout: "68%",
+      plugins: { legend: { position: "bottom", labels: { boxWidth: 10, font: { size: 11 } } } },
     },
   });
 
@@ -122,16 +127,19 @@ function renderCharts(data) {
     data: {
       labels: aspects.map((a) => a.aspect),
       datasets: [
-        { label: "Ijobiy", data: aspects.map((a) => a.positive), backgroundColor: "#059669" },
-        { label: "Neytral", data: aspects.map((a) => a.neutral), backgroundColor: "#d97706" },
-        { label: "Salbiy", data: aspects.map((a) => a.negative), backgroundColor: "#e11d48" },
+        { label: "Ijobiy", data: aspects.map((a) => a.positive), backgroundColor: "#059669", borderRadius: 3 },
+        { label: "Neytral", data: aspects.map((a) => a.neutral), backgroundColor: "#d97706", borderRadius: 3 },
+        { label: "Salbiy", data: aspects.map((a) => a.negative), backgroundColor: "#e11d48", borderRadius: 3 },
       ],
     },
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      scales: { x: { stacked: true }, y: { stacked: true } },
-      plugins: { legend: { position: "bottom" } },
+      scales: {
+        x: { stacked: true, grid: { display: false }, ticks: { font: { size: 10 } } },
+        y: { stacked: true, grid: { color: "#f1f5f9" } },
+      },
+      plugins: { legend: { position: "bottom", labels: { boxWidth: 10, font: { size: 11 } } } },
     },
   });
 }
